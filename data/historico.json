@@ -1,7 +1,7 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-18T15:36:59+00:00",
- "total_itens": 7094,
+ "atualizado_em": "2026-12-19T14:52:53+00:00",
+ "total_itens": 7173,
  "execucoes": [
   {
    "tipo": "diaria",
@@ -3368,9 +3368,4106 @@
     "interessante": 8,
     "baixa": 85
    }
+  },
+  {
+   "tipo": "diaria",
+   "inicio": "2026-12-19T14:51:56+00:00",
+   "fim": "2026-12-19T14:52:53+00:00",
+   "modo": "heuristico",
+   "stats": {
+    "brutos": 262,
+    "novos": 79,
+    "duplicados": 182,
+    "nao_dermatologicos": 1,
+    "atualizacoes": 0,
+    "antigos": 1,
+    "analisados_ia": 0,
+    "fontes_primarias_localizadas": 0,
+    "alertas": 0
+   },
+   "por_fonte": {
+    "PubMed": 89,
+    "FDA — Press Releases": 0,
+    "FDA — MedWatch Safety Alerts": 0,
+    "FDA — Recalls": 0,
+    "EMA — News": 0,
+    "JAMA Dermatology — Online First": 3,
+    "JAMA Dermatology — Current Issue": 0,
+    "Google News (en)": 117,
+    "Google News (pt)": 51,
+    "ClinicalTrials.gov": 2
+   },
+   "erros": [],
+   "relevancia": {
+    "muito_relevante": 0,
+    "relevante": 2,
+    "interessante": 11,
+    "baixa": 66
+   }
   }
  ],
  "itens": [
+  {
+   "titulo_original": "Natureza pode ser a chave para vencer o melanoma resistente aos medicamentos",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdk0tSzZjSllnU1MzdVRtUDhseTBmLUFQd0FQOFZtMGhPOHUzMVU0MXFsaUc5c21fWTgxTWtKV1B3UmtuXzlkM3djTVBQckhqTnVGb2hyd0I3Nk5RbUtnZkpKOE1HT0pnWlRtODdwNEZ2T1ZBQ0djUWlRS1diczNSdmFMbHA0RVFtWVlkZldXWTEwandMLUlnR0c5OGZmM2wyeXlMZTY2a3p2OGQ4Y0kwRXpCRFNfQ3RsUTU5VDdQcDI1QQ?oc=5",
+   "url_veiculo": "https://sapo.pt",
+   "fonte": "SAPO",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-19T10:55:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Natureza pode ser a chave para vencer o melanoma resistente aos medicamentos SAPO",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "melanoma tratamento",
+   "id": "9d3e0e0f51084b3a",
+   "encontrado_em": "2026-12-19T14:52:52+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Melanoma"
+   ],
+   "assunto": "Melanoma",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Natureza pode ser a chave para vencer o melanoma resistente aos medicamentos SAPO",
+   "titulo": "Natureza pode ser a chave para vencer o melanoma resistente aos medicamentos",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Pele irritada depois da piscina: o que observar nas crianças.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU005VE9Ia3FHQUNrelZYaVA4c25hUENnbGtoZTlNcEhMRjBsVjBvMEtSWUVib25NcERwcXdlS2dRN09mOWhlaG1VemdmNU5sQ1NpU3hFSkVDbkpmdDByTGYwbFRtV1lSMGlORDFwQmptZWl4RzlSQ1VhZS1kVXVMY2Nwc0xwcXVkQlZmdVVFWHNpMFpHYnJLcVU3RkhCRjJPN1psWFFoYw?oc=5",
+   "url_veiculo": "https://gazetadasemana.com.br",
+   "fonte": "Gazeta da Semana",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-19T09:40:45+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Pele irritada depois da piscina: o que observar nas crianças. Gazeta da Semana",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatite atópica tratamento",
+   "id": "b065e28e9a890e30",
+   "encontrado_em": "2026-12-19T14:52:52+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia pediátrica"
+   ],
+   "assunto": "Dermatologia pediátrica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Pele irritada depois da piscina: o que observar nas crianças. Gazeta da Semana",
+   "titulo": "Pele irritada depois da piscina: o que observar nas crianças.",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Câncer de pele: Especialista do HDT-UFNT destaca ações individuais e coletivas para prevenção da doença",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSHhzazBhb3dINWVURXR1dnNGdGZiUTU3TGRNNmo5MUROUnNxWjZEMHlGbUZ3bndZZjJKUDhmZ21QcjZUZV9RaXdjemxMNGtLcFo5V0p6bzdVNmVjVDF1cE43MTZSbEZ6QzF2QzZwODkwWUw5S1F3b29lODJ6cnJaTkpUeU1mV183TTRJMjB4N1pWaEtoMmdacVdiQlNGVXlTbWVVdE5QTXRncmVRaTJzWmdtdlVnOUdzZXB0UlUzZS1LaFd4dnFTSDZRMUgwUnhPcG13OWhKVUh4dmtKeWdIM3UtNjNfSTdLNWMwd1FmZ2dzQVRzRWxnVkZ0emN1Si1YLWczSERndC1KSWZJUFpYa3VxemltWE0wQURTZlRncVVaYUQ4Y19qQ2hGVmU?oc=5",
+   "url_veiculo": "https://www.gov.br",
+   "fonte": "www.gov.br",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-18T17:05:03+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Câncer de pele: Especialista do HDT-UFNT destaca ações individuais e coletivas para prevenção da doença www.gov.br",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "câncer de pele estudo",
+   "id": "dc12d2f1213f1b34",
+   "encontrado_em": "2026-12-19T14:52:51+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 1,
+   "tipo_evidencia": "comunicado oficial",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: comunicado oficial (+1)",
+    "fonte: fonte oficial/primária (+3)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Câncer de pele: Especialista do HDT-UFNT destaca ações individuais e coletivas para prevenção da doença www.gov.br",
+   "titulo": "Câncer de pele: Especialista do HDT-UFNT destaca ações individuais e coletivas para prevenção da doença",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "De pintas a feridas: saiba identificar sinais de câncer de pele",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYURaU2hLSWRCOUpwdkNVbDUyb3BXQy1iMTQyRUpXZGJOSWN5QnFTaXFVWlM5ZjNWendUNi1pR2R0a2Y4T05keU80Z01RZks4ME1SMi1iSVRYdXd6UVdfTVVzM2tiZ1ZVemtuTnpwY2tUYnhVVGF5ejh5XzBrNjdSWUZ6S3NVbDNReGZ3Yi1lM19ONmdIRzZfSjhlaXpFOF9CdHhtdlN2M3E5Wm8?oc=5",
+   "url_veiculo": "https://revistakdea360.com.br",
+   "fonte": "Portal Revista Kdea 360",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-19T05:25:23+00:00",
+   "atualizado_em": null,
+   "resumo_original": "De pintas a feridas: saiba identificar sinais de câncer de pele Portal Revista Kdea 360",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "câncer de pele estudo",
+   "id": "c3494703a2e714a1",
+   "encontrado_em": "2026-12-19T14:52:51+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "De pintas a feridas: saiba identificar sinais de câncer de pele Portal Revista Kdea 360",
+   "titulo": "De pintas a feridas: saiba identificar sinais de câncer de pele",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dezembro Laranja mobiliza unidades de saúde e trabalhadores de Içara para prevenção do câncer de pele",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ3BQeHhxUi1DbjhoZjNlNks1RUUwbGprVFVzamYwV3Y2Undfc1hsMDRuSEtQQmZQN0g5cnR1NkdoOXpMNWFUNXhyMWRUR1lwbkRYWFdMV3BGUDVPX2hLNWFQNkJBZEFLSmZEb2J2YWt0YmJWSThpWEwzdGUwN1JHbDA3bXBvUXRVVFF3RlNqMXpWaEVlbUttMXFNUkJTcTFrV0NvTzMtcUcxN3J1NW5YMVhWeFFmWTQtNHFnUUV3N0RkUzk3TWFHUHkzODJ3OTFLTngta1lQR2hWUFZpVGZzc1ZNV2wwVmNYa0xIYnp3?oc=5",
+   "url_veiculo": "https://www.icara.sc.gov.br",
+   "fonte": "Município de Içara",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-17T20:25:19+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dezembro Laranja mobiliza unidades de saúde e trabalhadores de Içara para prevenção do câncer de pele Município de Içara",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "câncer de pele estudo",
+   "id": "4f3551fd9192d7ab",
+   "encontrado_em": "2026-12-19T14:52:51+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [
+    {
+     "fonte": "G1",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQN2VrODFJZ1c2cFd5Unc2OUxUTXpEQW9NYUFmXzE3eDFqdWJTS05aeVNzdzc0OHY4ZS1neDU4N1VRd2x3VldNRzJvLVEwVmw2YThIcEpzVXgtNDBFQ0J3VENTUlhKR0dpck90bVFYRUlKSWFDQXZSc185Z0lGMWhhTnE4MDQ0aWtESUNxbS1NOUc1UG01cDYwMV9Gc2RFNVJvcWVJZEpXdmd1ZVB5MEZlTlozSEtzdGx6UVFqU0VHYk1hci1jb0UwS3p6U3FRMGY3QXBxMnpSa0tHZlJ3UlpIekFMT1dsdmFNa2hITHdmQjJIVFVJekI2NFhXS0pTNGJORGRfUzlpcWhRMWt0dFA0eGVaQXdxRk56eFJzWmxMRDhOWjhNVU5JTGZKanZwUdIBvAJBVV95cUxNSHk3aUlXVmRRYWViWDNRUVdyTVcyM0RMTmRoMUlzeUpQTFA4ZEVqZUVCSFdOdXR0OVpGYlptZ0M0WTJuR2szZld2NndkRTRja0Jydzhydjk2TzhORlpyaTlaXzJJQ2luRm1LdWZiQ0FSZ0JyQlI1dE5lNkw4UVUtb1JRX3Z4a2JaMXJGdFA1dGI0VDBlbjE2RXRCQUdoM0Y2SjAyQUUxNDBxbEJneDlLeDdSRHdwbEZRQUx5YVNwNmNmemF0OE9FUlFJNElCdGJRMGdJNlRLbkNTenQ4VktJZ3EtSXozLXIwaVBTYnF0V2RoaE05X0tSbDg3MVVhcFZNbFhDWUhjRlBEa1FrckVxckpRVmppYjJBMXUycVdoR2ZONzRkbzZrTFIwOFdDMGVUNUNTcmtvYV9qcjBq",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:52+00:00",
+     "motivo": "repercussão na imprensa"
+    }
+   ],
+   "nivel_fonte": 1,
+   "tipo_evidencia": "comunicado oficial",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: comunicado oficial (+1)",
+    "fonte: fonte oficial/primária (+3)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Dezembro Laranja mobiliza unidades de saúde e trabalhadores de Içara para prevenção do câncer de pele Município de Içara",
+   "titulo": "Dezembro Laranja mobiliza unidades de saúde e trabalhadores de Içara para prevenção do câncer de pele",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Câncer de pele: Dezembro Laranja e cuidados com sinais",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRqd0xsQXBtdk5vU01SaTZtUnV3ZmNEcUpvZm5pNU9XX3p4cHg5WF9oTk4yMjFYYThZT1lMNXdoWEE0M2pnSDBieDFCWmhRVHZLYzREUGphUzF6WDN5SHVEX2E0S2tWVF9zY2IzSDJMRDFNcDBWR19DMW1kUkNtYkJJVjE0ZnkwRktHRGcyLVNVWEhDbzU4UHZFS09qZw?oc=5",
+   "url_veiculo": "https://tribunaonline.com.br",
+   "fonte": "Tribuna Online",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-17T16:33:38+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Câncer de pele: Dezembro Laranja e cuidados com sinais Tribuna Online",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "câncer de pele estudo",
+   "id": "43348a71d0f1294d",
+   "encontrado_em": "2026-12-19T14:52:51+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "Câncer de pele: Dezembro Laranja e cuidados com sinais Tribuna Online",
+   "titulo": "Câncer de pele: Dezembro Laranja e cuidados com sinais",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico",
+   "fonte_primaria_id": "73e12584d99ae6bd",
+   "fonte_primaria_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlJsM3YzTW40WUM2bVRKTllxTngxQlRpVjNtRVd4SXVreVB6UUJtb2VCMmdyd211SXU0Y3ZBc2VMX1hRQXdlQl9PeHFQWEVZelQxbE5XdGc0RlVzVV8zQXgzMlNEUHRCSmZnN3JNQktINFBYOGtJYUhfNkR3VzZjUA?oc=5",
+   "fonte_primaria_titulo": "Dezembro Laranja: câncer de pele requer atenção aos sinais e cuidados diários de proteção solar"
+  },
+  {
+   "titulo_original": "Melasma pede filtro solar até em dia nublado e clareador sem receita pode piorar manchas, alerta a SBD",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLXcxcXlrT21qdUJXR1Y1YjNXNElVU0ZDcmpqelZPaFJtZk9zRGhPem9OUVpLQmtFMjM2OE9NTGllSnFNTVNEYTB0RXBjZW5BLTFNbHMtT0dYYWJIVnU5eEI1OWdCRm53Y2Z2d0ExcHcwVnBneFJ1V241N1JQTml5bnJ5akRadmJ5NFFjdEFJNGRPWU1kODlNc2ZyXzVYa0c5dGJEbzh3b3NnczBQckdzcVBLcE90bXlPNTlSVGx3WHVfTHYydWxVcmRaSUxhcktVa0lXMjkwTXY2c2h0bVRQd0ZPZGo?oc=5",
+   "url_veiculo": "https://www.brasil247.com",
+   "fonte": "Brasil 247",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-19T11:45:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Melasma pede filtro solar até em dia nublado e clareador sem receita pode piorar manchas, alerta a SBD Brasil 247",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "f57f86feb77adbeb",
+   "encontrado_em": "2026-12-19T14:52:50+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Fotoproteção / protetor solar",
+    "Hiperpigmentação / melasma"
+   ],
+   "assunto": "Fotoproteção / protetor solar",
+   "alerta_seguranca": true,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)",
+    "tema de segurança (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Melasma pede filtro solar até em dia nublado e clareador sem receita pode piorar manchas, alerta a SBD Brasil 247",
+   "titulo": "Melasma pede filtro solar até em dia nublado e clareador sem receita pode piorar manchas, alerta a SBD",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Acne solar surge com suor, sol e filtro inadequado, e sardas brancas com o dano solar acumulado, explica a SBD",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNODhYS3lMdjNWekFxUE5rMWd6eXdnOEpWSU5hQUVYQjRvV09NdjJ3VjhmYjVUblVXZEF4RC1XNExjNDFGWDNmNmExTnVteS1UUTBfbzBwLXVLZndFejJTenU1RUp6MWZfb1BfTVJoelNkYmRsd3ljSERQN0x4a1Z2S0hRd1JveVFTMEFGeDlTWXdRYzR4eW83UXJpamRhYWNneHlTNmExWmpHQ1FEU0FrZk9xNVpZUUpvTXlUU053ZEVxcjFobVJEYXlmTVFwT3hlc0NiSlBRSFdtaDZqU1JueUFFZWE0MHpCZDF0Xw?oc=5",
+   "url_veiculo": "https://www.brasil247.com",
+   "fonte": "Brasil 247",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-17T20:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Acne solar surge com suor, sol e filtro inadequado, e sardas brancas com o dano solar acumulado, explica a SBD Brasil 247",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "6eafec26b65ce302",
+   "encontrado_em": "2026-12-19T14:52:50+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Acne"
+   ],
+   "assunto": "Acne",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Acne solar surge com suor, sol e filtro inadequado, e sardas brancas com o dano solar acumulado, explica a SBD Brasil 247",
+   "titulo": "Acne solar surge com suor, sol e filtro inadequado, e sardas brancas com o dano solar acumulado, explica a SBD",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Minas Gerais registra 2,3 mil mortes por câncer de pele",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUpGMEw4MzA3SmJob0NPY25HZmJMSU5PcGhiV3NoSm00dE1VQlkyUFF6ZEY3TzNfSTNhX296QUozYUo0VS1kVzhTdTRDVWRyUVFRYlMxbWxVWmg3dEFWRXRtMDJoR055ZHNaRWdUV01YbUpHN000S2hvVWUtMjRmbUtScTU1dWNQRjNaS2htTTNvZw?oc=5",
+   "url_veiculo": "https://www.portalondasul.com.br",
+   "fonte": "ONDA SUL",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-16T20:55:26+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Minas Gerais registra 2,3 mil mortes por câncer de pele ONDA SUL",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "030703cd659eb6ad",
+   "encontrado_em": "2026-12-19T14:52:50+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Minas Gerais registra 2,3 mil mortes por câncer de pele ONDA SUL",
+   "titulo": "Minas Gerais registra 2,3 mil mortes por câncer de pele",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQN2VrODFJZ1c2cFd5Unc2OUxUTXpEQW9NYUFmXzE3eDFqdWJTS05aeVNzdzc0OHY4ZS1neDU4N1VRd2x3VldNRzJvLVEwVmw2YThIcEpzVXgtNDBFQ0J3VENTUlhKR0dpck90bVFYRUlKSWFDQXZSc185Z0lGMWhhTnE4MDQ0aWtESUNxbS1NOUc1UG01cDYwMV9Gc2RFNVJvcWVJZEpXdmd1ZVB5MEZlTlozSEtzdGx6UVFqU0VHYk1hci1jb0UwS3p6U3FRMGY3QXBxMnpSa0tHZlJ3UlpIekFMT1dsdmFNa2hITHdmQjJIVFVJekI2NFhXS0pTNGJORGRfUzlpcWhRMWt0dFA0eGVaQXdxRk56eFJzWmxMRDhOWjhNVU5JTGZKanZwUdIBvAJBVV95cUxNSHk3aUlXVmRRYWViWDNRUVdyTVcyM0RMTmRoMUlzeUpQTFA4ZEVqZUVCSFdOdXR0OVpGYlptZ0M0WTJuR2szZld2NndkRTRja0Jydzhydjk2TzhORlpyaTlaXzJJQ2luRm1LdWZiQ0FSZ0JyQlI1dE5lNkw4UVUtb1JRX3Z4a2JaMXJGdFA1dGI0VDBlbjE2RXRCQUdoM0Y2SjAyQUUxNDBxbEJneDlLeDdSRHdwbEZRQUx5YVNwNmNmemF0OE9FUlFJNElCdGJRMGdJNlRLbkNTenQ4VktJZ3EtSXozLXIwaVBTYnF0V2RoaE05X0tSbDg3MVVhcFZNbFhDWUhjRlBEa1FrckVxckpRVmppYjJBMXUycVdoR2ZONzRkbzZrTFIwOFdDMGVUNUNTcmtvYV9qcjBq?oc=5",
+   "url_veiculo": "https://g1.globo.com",
+   "fonte": "G1",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-18T20:10:27+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele G1",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "câncer de pele estudo",
+   "id": "c5c104c87330011b",
+   "encontrado_em": "2026-12-19T14:52:50+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele G1",
+   "titulo": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico",
+   "fonte_primaria_id": "4f3551fd9192d7ab",
+   "fonte_primaria_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ3BQeHhxUi1DbjhoZjNlNks1RUUwbGprVFVzamYwV3Y2Undfc1hsMDRuSEtQQmZQN0g5cnR1NkdoOXpMNWFUNXhyMWRUR1lwbkRYWFdMV3BGUDVPX2hLNWFQNkJBZEFLSmZEb2J2YWt0YmJWSThpWEwzdGUwN1JHbDA3bXBvUXRVVFF3RlNqMXpWaEVlbUttMXFNUkJTcTFrV0NvTzMtcUcxN3J1NW5YMVhWeFFmWTQtNHFnUUV3N0RkUzk3TWFHUHkzODJ3OTFLTngta1lQR2hWUFZpVGZzc1ZNV2wwVmNYa0xIYnp3?oc=5",
+   "fonte_primaria_titulo": "Dezembro Laranja mobiliza unidades de saúde e trabalhadores de Içara para prevenção do câncer de pele"
+  },
+  {
+   "titulo_original": "Dezembro Laranja: cuidar da pele é cuidar da saúde",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRa21wa2VGZ2ZhOF9CZGNSdmI5OVJrdjY1VVJNby14aXVXTm9KdFRfNHRaak1KeXFSQmtVNDZpY3BnckRDWk56MENVMGx3dnAyTFFNMFYxVEM3YTZwNmFKRUxkQjFiQ3Mzdkp1bXl0NHE?oc=5",
+   "url_veiculo": "https://esbrasil.com.br",
+   "fonte": "ES Brasil",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-18T18:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dezembro Laranja: cuidar da pele é cuidar da saúde ES Brasil",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "54d82dcb05a159c9",
+   "encontrado_em": "2026-12-19T14:52:49+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Dezembro Laranja: cuidar da pele é cuidar da saúde ES Brasil",
+   "titulo": "Dezembro Laranja: cuidar da pele é cuidar da saúde",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5",
+   "url_veiculo": "https://www.brasil247.com",
+   "fonte": "Brasil 247",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-18T20:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD Brasil 247",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "09c6fd3877294d97",
+   "encontrado_em": "2026-12-19T14:52:49+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD Brasil 247",
+   "titulo": "Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dezembro Laranja: saiba como prevenir o câncer de pele e identificar os sinais de alerta",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0lCREVoN3VRUE9XOEVKOHRBMjJFWlRQeERnNC1vMTlFN2EwWTMwR0hOeEkxZnk5UE5ORHdhLUZ1U1NVd05vZDR1ZG9uYlN1dTkxVndsbUdGUDFnTG1lSHlJTUItMHRSWEVNMU9xX3Y1d204YnRQeFBPV3RSYnZuTkZmenQ1V1otUlJEYWx5dk9KRkp0RFRFR25ySWlsRHFERG04ZFBYTnRFejhDNml2UHJkRXRfQQ?oc=5",
+   "url_veiculo": "https://gpsbrasilia.com.br",
+   "fonte": "GPS Brasília",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-18T23:00:51+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dezembro Laranja: saiba como prevenir o câncer de pele e identificar os sinais de alerta GPS Brasília",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "9c3a94577244069f",
+   "encontrado_em": "2026-12-19T14:52:49+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": true,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)",
+    "tema de segurança (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Dezembro Laranja: saiba como prevenir o câncer de pele e identificar os sinais de alerta GPS Brasília",
+   "titulo": "Dezembro Laranja: saiba como prevenir o câncer de pele e identificar os sinais de alerta",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "HU-UFSCar alerta para prevenção do câncer de pele",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lMRklPU0RQeUF5SFhyT3h0R3J1UWUtYm1VMWFwZlNvaUxfU2E0aE8tY2dDZ0d0TXFxaUd1V3ZWc0ZuaXJBUzdvSVFDV3FkajZRQ01ZbWtobWFXbFctUjVzTm5CdkFxbUVxV3ptQ0ExeXVUTmNOcTJLS1BxYXFCaWNUTEF2UTZpRjRWRHVnZEpUdFBIS3c?oc=5",
+   "url_veiculo": "https://jornalpp.com.br",
+   "fonte": "Jornal Primeira Página",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-17T13:11:40+00:00",
+   "atualizado_em": null,
+   "resumo_original": "HU-UFSCar alerta para prevenção do câncer de pele Jornal Primeira Página",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "Sociedade Brasileira de Dermatologia",
+   "id": "31495e3183c064a6",
+   "encontrado_em": "2026-12-19T14:52:49+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": true,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)",
+    "tema de segurança (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "HU-UFSCar alerta para prevenção do câncer de pele Jornal Primeira Página",
+   "titulo": "HU-UFSCar alerta para prevenção do câncer de pele",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico",
+   "fonte_primaria_id": "8a8b30475db58a5e",
+   "fonte_primaria_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV28tcUp4REt1ZnRJWTdvclo5XzRWSXBRR1gweGQ4V2tvRmRtdHdBb1JjTkVEeTk2S0NIOVRZT1FRQjZSWWdFWldoUWlQdHZQRTU3VGhrdW1hNm1Cdzc3RlQ0YnRlUVV6d1ZXVHZ3ejE0UXNFMGdDNDZYTHY1ZW1WdWwyWXkyMlpDczE0OXlQSW5BY2cwS09ueEdjNld5ZUlpYTBVcjY5czZYRGJDMEwyWVkxcUJGSWMwRC1tcS1aN3YwWGs0R0FlQTRpclBUcDlIUzFNWDRzNWFidkFmRVpBRFZJMlY?oc=5",
+   "fonte_primaria_titulo": "HSPM realizará campanha para prevenção ao câncer de pele"
+  },
+  {
+   "titulo_original": "Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INnNyR3kxbDQzQ2EwWlpLSmZJLW9iRWxQdXdlWmJyMXZPR0ZXLXVBdVpROS1yOFl5UUU5bFRBY0stbkJfaEItcEs3ZFJCU0Z2dWQxOHNRamJSakV6M3ZtempLUDZ5ZWFhNVVuUHMybS1XbkU?oc=5",
+   "url_veiculo": "https://www.medpagetoday.com",
+   "fonte": "MedPage Today",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T20:55:57+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim MedPage Today",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "sunscreen study",
+   "id": "44d351dc9b25345e",
+   "encontrado_em": "2026-12-19T14:52:48+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Inteligência artificial",
+    "Fotoproteção / protetor solar"
+   ],
+   "assunto": "Inteligência artificial",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim MedPage Today",
+   "titulo": "Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Skipped sunscreen and drank a beer? Dutch music festival experiment reveals what makes humans ‘mosquito m",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMk9zS3NmbWlya3l0RmMxVm1QcTRiVmt1ZU1yc1lUZVlVdlZFZGNycTEzLVJ3Qzc4cTJjQzRGUkRXREZNd3praWlPZ0RiQTFYLVJ5RXFxMDNTVnZhVEpjYzRoWXAxYVM4TXphUy11b1ZnYkdfM0ZnRU1GNkRMZG9MS2djeGJzYmpmZzNTb0dWMldLcXVUX0Q5RzE4c05MTno2dXVaQUptS050VkMtZEpmQm91Q2t2NEVnZi1FUWdlSGpKQ2ZqaThqbDl3QWl0Q08tbGpVQlhBMVloNjh4NHg0SlhYUW1JMWYtbjRMR2NmT2JfVXA1TlN0OUtPc19ZMnJuNzhxMHpBSWdoZjZGYVVMakFDMWRtZ9IBmwJBVV95cUxQSnlXWHpXdnY4TlU2OHBvUDdBWXdLSEVtanctNm5JUlBUZzdTUmg4QU1JZ2I1S0FHOTBqbHNJdXd1bU5PZVJMNktmeW5ZamxXMlhTWF9HeVplRWtIZTM1TTlNbHlENkJEdHpEQ0N0RWo4RGhiM2RXOUNDazJxSzBpRFhaWXNwX3hYaU1ZazJwSnNXWWtGT3M2NmVVNHE0TjNTcjhlODYtUEJqNW9DOGdSQ0VPY3l5QjVaaVNnZmd6a0Zicl9zZEVrRm9IVjE4M25vYWpBTnYxM3Z3NHZVMXlyV3ZaeDhEVFQ4SEN1Q1B3dHY4LUNwenJFMmlXTE9nMkIxb2RFQlNreWE0SHpaVFNvRDRCWEQ3c1V3Yms4?oc=5",
+   "url_veiculo": "https://timesofindia.indiatimes.com",
+   "fonte": "The Times of India",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T00:55:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Skipped sunscreen and drank a beer? Dutch music festival experiment reveals what makes humans ‘mosquito m The Times of India",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "sunscreen study",
+   "id": "d198372ebe56789f",
+   "encontrado_em": "2026-12-19T14:52:48+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Fotoproteção / protetor solar"
+   ],
+   "assunto": "Fotoproteção / protetor solar",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Skipped sunscreen and drank a beer? Dutch music festival experiment reveals what makes humans ‘mosquito m The Times of India",
+   "titulo": "Skipped sunscreen and drank a beer? Dutch music festival experiment reveals what makes humans ‘mosquito m",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Via S. Balestra 22B, CH - 6900 Lugano, Switzerland | +41 91 973 45 20 | eadv.org | Copyright - EADV 2026",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1LZkNHRVMtMXNnZFhMbzV6TE9hSXpBdXJ2RVJDTi1GNHFTZUZGaEpyLUI4Xzk1VHV6MWFWWWc0OA?oc=5",
+   "url_veiculo": "https://eadv.org",
+   "fonte": "European Academy of Dermatology and Venereology | EADV",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T03:39:19+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Via S. Balestra 22B, CH - 6900 Lugano, Switzerland | +41 91 973 45 20 | eadv.org | Copyright - EADV 2026 European Academy of Dermatology and Venereology | EADV",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "site:eadv.org news",
+   "id": "5108216e17d21dc5",
+   "encontrado_em": "2026-12-19T14:52:48+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 1,
+   "tipo_evidencia": "comunicado oficial",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: comunicado oficial (+1)",
+    "fonte: fonte oficial/primária (+3)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Via S. Balestra 22B, CH - 6900 Lugano, Switzerland | +41 91 973 45 20 | eadv.org | Copyright - EADV 2026 European Academy of Dermatology and Venereology | EADV",
+   "titulo": "Via S. Balestra 22B, CH - 6900 Lugano, Switzerland | +41 91 973 45 20 | eadv.org | Copyright - EADV 2026",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Vai aproveitar o verão? Dermatologista explica 7 cuidados essenciais para proteger a pele",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnlIdmh1VFdPOXJmTmtkWXRnY2F0S2hQVUllRF9rRXNyUjBWbDF0UlMwNV9nT3FlX1NCa0FwQzZqeEhGTzZPS0lNazkwVkp0RTM1LXpEUHcxWXRlaHR1V0FqcEp5WmNHUzN5R21SbXFJVDI3VlJmSGh4eWVNWkRmZ2ZRdFNuNW91VXFHX0hFdmZWNVV4SEkzbXA5X0JjSTRDMUhKTHZSVVdrVFhIM24zb2Y1SjVCNFRNUDFKT0RvZVlHSTJiVW9xSUdQakJIQQ?oc=5",
+   "url_veiculo": "https://revistakdea360.com.br",
+   "fonte": "Portal Revista Kdea 360",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "pt",
+   "publicado_em": "2026-12-19T03:33:26+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Vai aproveitar o verão? Dermatologista explica 7 cuidados essenciais para proteger a pele Portal Revista Kdea 360",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatologia novidade",
+   "id": "36cf0ae6eb48cd9c",
+   "encontrado_em": "2026-12-19T14:52:48+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Vai aproveitar o verão? Dermatologista explica 7 cuidados essenciais para proteger a pele Portal Revista Kdea 360",
+   "titulo": "Vai aproveitar o verão? Dermatologista explica 7 cuidados essenciais para proteger a pele",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "AbbVie stock: Rinvoq posts positive late-stage skin-trial data",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNktHb1dfSjFQTjV2d0RsaEduYmFnbUdoQWgtVGpQZUJxbDNhUFR5NjFObXY0alNGcmV5RkZ0eUkxU2VtSUZWai1RWVRHcUJxSVVYNWZ2TkdTYTFxd1NnRzQ5OHNMcGk4Q015YWRhc3h3aW9aTjgyRFNMaHNEM2lKNTNvTXBkRnZzaGNKaU9JcHlmanFkR2M0eXZuUFg3ZERKWE1fQU1HbU9wS0F3LUtJM1M2UnlOYi1Say1NcHlzRENFZw?oc=5",
+   "url_veiculo": "https://www.ad-hoc-news.de",
+   "fonte": "AD HOC NEWS",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T09:32:18+00:00",
+   "atualizado_em": null,
+   "resumo_original": "AbbVie stock: Rinvoq posts positive late-stage skin-trial data AD HOC NEWS",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "hidradenitis suppurativa latest research",
+   "id": "7db98c2b2e7be2b3",
+   "encontrado_em": "2026-12-19T14:52:47+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "AbbVie stock: Rinvoq posts positive late-stage skin-trial data AD HOC NEWS",
+   "titulo": "AbbVie stock: Rinvoq posts positive late-stage skin-trial data",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUxxd1llSTNtTGwzMTB4NGJfMTBjNXIzU29tU0hUUVRpVjVPMHhnX2NOY3VqY0VLZGt0NWZjN180eUV1X1ZvVERmdnI0QUJoUHFsWDd5dS10QXhrNHpja3MteExoX25KMC0xeGdONEFxQUFVVkViVVBwcGdfU3VNVjh6WUI4Y1Vwa29IeGJkdF8zbG1WMFBNZ1QtY2VvaXpVS3ZZaVJRSmdJX2xBQUl5ZExEaF9sVGVCUVVJSW40enotQW1lS0pxRE9tUW9ueDcwVllxRGZn?oc=5",
+   "url_veiculo": "https://www.newsfilecorp.com",
+   "fonte": "TMX Newsfile",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T17:28:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments TMX Newsfile",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology laser research",
+   "id": "6ff7ec641ce93dcc",
+   "encontrado_em": "2026-12-19T14:52:47+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Lasers e tecnologias"
+   ],
+   "assunto": "Lasers e tecnologias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments TMX Newsfile",
+   "titulo": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Q&A: Indoor Tanning and the FDA Sunlamp Rule, With Deborah Sarnoff, MD",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjdoVks1dlB2T0ktaW1rV2cwYUVZWDlERVdvTHdBM0ktSGZ5SjBNa0MwcGZhbGljTnItcU1LVEQ5Mk9mZWNBQ2ZBQ2VqaWtPbkFpVXhVT1FkWXFkMVlKTHNxX0NIbWNIN0pwa05ZczhfNVU2Vm5oWE1QUzN1Z3BtdWM1a0R4eUdwWDlhSGMwcXEybENzSlZZ?oc=5",
+   "url_veiculo": "https://www.dermatologytimes.com",
+   "fonte": "Dermatology Times",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T20:21:33+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Q&A: Indoor Tanning and the FDA Sunlamp Rule, With Deborah Sarnoff, MD Dermatology Times",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology artificial intelligence",
+   "id": "45d7aea09d99793b",
+   "encontrado_em": "2026-12-19T14:52:47+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Q&A: Indoor Tanning and the FDA Sunlamp Rule, With Deborah Sarnoff, MD Dermatology Times",
+   "titulo": "Q&A: Indoor Tanning and the FDA Sunlamp Rule, With Deborah Sarnoff, MD",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Skyderm, a Chennai-based Aesthetic Clinic, Introduces India's First-of-its-kind Glass Skin Facial Party",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVjNYZjBaWHVPQzFfa2hILVRuaXhtS0ZYN3lFclM0NGRJZ3FVeVI2Nnl6TmUwbFVBX3FKR2JOMExycUpzNk9BcFRuU1pwTG9VV2wzV0ZMWGRSZXU0ZnRiSV9scTZnSVJZSVh2VEJkT1dMOHd5ZWJHQVdpd053cnJRNXdTc1JEcXc1X0Y2VHQ0UWZvQmZrR25TZW9KVjNsME9PRnZrcG5IM19wd05fOFVxWHZUVGVZRmtvZ3kwUEJBWEVtYzgwUUVqdWpSWlhhSy1ZajRpMHhwSjBUWkpLaG16OTlmTktFaWM?oc=5",
+   "url_veiculo": "https://www.aninews.in",
+   "fonte": "ANI News",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-17T06:07:45+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Skyderm, a Chennai-based Aesthetic Clinic, Introduces India's First-of-its-kind Glass Skin Facial Party ANI News",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology artificial intelligence",
+   "id": "a5c953b0a998b0a2",
+   "encontrado_em": "2026-12-19T14:52:47+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Skyderm, a Chennai-based Aesthetic Clinic, Introduces India's First-of-its-kind Glass Skin Facial Party ANI News",
+   "titulo": "Skyderm, a Chennai-based Aesthetic Clinic, Introduces India's First-of-its-kind Glass Skin Facial Party",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Complications from rapid skin peeling and mesotherapy injections for beauty treatments to prepare for Tet (Lunar New Year).",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkdXTndQZHFob3V1Q0xrX2lTU0p2WktPZUtTSEZSd2g3OUhDbmF4d0h5NDJYR1JNbzdad0ppX252WHFwd19UQk96MTdvdWVhVEJIRl9MaTd5WW42OG9ZWWlDdUxWX3E3TXFkcGp6cU5tRkVNNERld2otanNaMUNWTURLM0k?oc=5",
+   "url_veiculo": "https://www.vietnam.vn",
+   "fonte": "Vietnam.vn",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T04:12:37+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Complications from rapid skin peeling and mesotherapy injections for beauty treatments to prepare for Tet (Lunar New Year). Vietnam.vn",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "acne new treatment",
+   "id": "b72d03ffad67de4e",
+   "encontrado_em": "2026-12-19T14:52:46+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Lasers e tecnologias",
+    "Complicações de procedimentos"
+   ],
+   "assunto": "Lasers e tecnologias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Complications from rapid skin peeling and mesotherapy injections for beauty treatments to prepare for Tet (Lunar New Year). Vietnam.vn",
+   "titulo": "Complications from rapid skin peeling and mesotherapy injections for beauty treatments to prepare for Tet (Lunar New Year).",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmtDcnF4OGYyNGVuWm41elozcmtfRU1WSUpaVWExQkpwUGV6dEdCdmdZSXZIaDcyU2lkZ1J0amN2blEwQ0RjZ3ZSVlhHOVpCa3dQY0VEQlBQa3lieno1TERma1VuMzdSZWI3YXZKMFJaZ09pRElpYmdWMzgwOFNhZHVZdjdSd2dCTlpBYzJFZmROWG1iMmtSeFJONE1BRjBRZmF2VWstbm1CdGc4bGI2QmRqSGRQY2JjdkJCVDJjR2VwWVN5MDBNY2JYYXVkTWPSAdMBQVVfeXFMT0xzVU5XQVpVZmpFZG9kNnlUQjJtMHVETThoYU5lX2VSRkdUVGFRYS1kZjE3X3hXcXJKTDczRjFtMzBsblNkNUM1bE9jVnBGNjhhMGpyNDk4djMtRkZ2VGc2ZFVwSmlTOHhIOWVDS2ZkQi0tblp0dXpGazdLYW96TTlOamUtRFh5cUJGS3gxTFoxeS1nYkNEQm55dGVHSkI3aVdRTmVFMGFxQjI1SGI4VnJNTXhFODVWYjhPV1NLUUVWc2FvbndZZlhUVEVMLTQwdjVLWQ?oc=5",
+   "url_veiculo": "https://www.dailyexcelsior.com",
+   "fonte": "Daily Excelsior",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T11:39:57+00:00",
+   "atualizado_em": null,
+   "resumo_original": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment Daily Excelsior",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "androgenetic alopecia new treatment",
+   "id": "c394a9e45478da4a",
+   "encontrado_em": "2026-12-19T14:52:46+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment Daily Excelsior",
+   "titulo": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "New treatments offer hope for people living with Psoriasis",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXNpaENZQ1dncGRUUzBiVVNJTjRDTHRtNWFEak96aFdwTzI5RTV1bjdqU0tDWDZkSjB0d2ZkZ2xBb0F0UVZ3MjFVTXZ3eENTQjE2UjUzSWZBRGtwdExXc3BaVmpYSGIxekFLa3pUaWl0UU9lRkVDLVVGSmlqQXhIQi1BTl9QS1BCUkx3QkhCOWlDQVVVQzgxd2k2TGpTMUZBOWVMRXdRbGtuSDhWTTlDN2JSVmZuY3NWc0h2ZzZuRnhFUQ?oc=5",
+   "url_veiculo": "https://www.king5.com",
+   "fonte": "KING5.com",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T20:56:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "New treatments offer hope for people living with Psoriasis KING5.com",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "psoriasis latest research",
+   "id": "c23d503c2a204c23",
+   "encontrado_em": "2026-12-19T14:52:46+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Psoríase"
+   ],
+   "assunto": "Psoríase",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "New treatments offer hope for people living with Psoriasis KING5.com",
+   "titulo": "New treatments offer hope for people living with Psoriasis",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Psoriasis Microneedle Systems Remain Short of Autonomous Treatment",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhuNVYwVVZjbWhacUN4UnUwVXdWeFk3NjdoMjdOS25nZW9tOVNwdDctWDlXV1F0NDVlTVBPNFR4LXhjMFVjbno5RWhoVkFVOXZOd1NaTGtUaHE4eXhxTzBrZ2VIUlhuckJCOExDYUZtTDF5U3daazgwRDJ6OE5IRnBiOHlxTHoyOHE2SzlYN0hhNnBVbHc?oc=5",
+   "url_veiculo": "https://bioengineer.org",
+   "fonte": "Bioengineer.org",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T13:29:09+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Psoriasis Microneedle Systems Remain Short of Autonomous Treatment Bioengineer.org",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "psoriasis latest research",
+   "id": "c84497a93d340077",
+   "encontrado_em": "2026-12-19T14:52:46+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Psoríase",
+    "Lasers e tecnologias"
+   ],
+   "assunto": "Psoríase",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Psoriasis Microneedle Systems Remain Short of Autonomous Treatment Bioengineer.org",
+   "titulo": "Psoriasis Microneedle Systems Remain Short of Autonomous Treatment",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "The Derm Files: Clear Skin, but What About the Joints?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1FpaXY1ZmhnYURaZ3FySHgxRjBWTmZsNzVpRkIwTnNtazBhRWY5cHFRUFpVVkxKLUJBTnVBc2ozVkVqVEFGS1RTeW9haGQ0UjhxejJpWllEdUhlMlNmdmdHUlUzcHFUZWxRTHpSdW9uMDFHdjFpWDJvMXVsZ2lTTFZFUlRlczFnSWpCdkIyYWp3SVJK?oc=5",
+   "url_veiculo": "https://www.dermatologytimes.com",
+   "fonte": "Dermatology Times",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T16:35:55+00:00",
+   "atualizado_em": null,
+   "resumo_original": "The Derm Files: Clear Skin, but What About the Joints? Dermatology Times",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "psoriasis latest research",
+   "id": "68f929f9bc228da4",
+   "encontrado_em": "2026-12-19T14:52:46+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "The Derm Files: Clear Skin, but What About the Joints? Dermatology Times",
+   "titulo": "The Derm Files: Clear Skin, but What About the Joints?",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnJ4b0VhTUFfOHVVNm44NF9BUmlBSjdHNjZibGMwekVtQjYxS3RyS1Y5Q29HTjBYT3RSbWtFUC1uVXFnT1JETFFKWEpibnMxZzI0MG0ybHg3d01pSFl4VEVNN2RUS3ZFMDlLcUt6cGJXQnJudmg0ZWp0Q0Q0M1AwVUpqR2pjU2h0cGpXVk95MWMzLS1IMDdkbDFtRE4xbHBCZ2xyNlE0NzF4UXZLbEQ4RkdfWUp4dmJtRTFJRU1TVnIyTXdQSGRKNElBUXkzT0JJWVdDeldpNHJOUEZsaFlvWTN4R0VmR3JZWWZUdGUya3JtOWxVN2x3RGN6bXpGQ0xLY2NnUVJ1TldQYlJjVDFqc01HRmtsR0ZXOGp0NUZKZXFFQXgxQlpIS0pvQkI1QTQ?oc=5",
+   "url_veiculo": "http://www.khou.com",
+   "fonte": "KHOU",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T12:47:42+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma KHOU",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "melanoma latest research",
+   "id": "d9359256e889bd4b",
+   "encontrado_em": "2026-12-19T14:52:45+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": "em estudo",
+   "assuntos": [
+    "Melanoma",
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Melanoma",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma KHOU",
+   "titulo": "Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Research Aims To Improve Melanoma Immunotherapy Care",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3d3RldZSE43cl9lREh4eHhkdzR1UUlJQVZZR1kxem1sWlFTSVAtc0I4Q0xLejBUWFJKV1p4RWdkdW5QdDk2WTBnbG5odU9RdzhqU0s5bl9Oa2lQcmtFWGlXcFdlZ0FISmpKSkViZzdtT01CT2psU3liTUZiVXhja3VmVEc4Z08yZ25z?oc=5",
+   "url_veiculo": "https://www.miragenews.com",
+   "fonte": "Mirage News",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T16:44:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Research Aims To Improve Melanoma Immunotherapy Care Mirage News",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "melanoma latest research",
+   "id": "f0d03c27ccf1a082",
+   "encontrado_em": "2026-12-19T14:52:45+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Melanoma"
+   ],
+   "assunto": "Melanoma",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Research Aims To Improve Melanoma Immunotherapy Care Mirage News",
+   "titulo": "Research Aims To Improve Melanoma Immunotherapy Care",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYW1hNU1ra1Z0VUVqaXNJbG9LSlRMSnI2S216aEpMaFpld0JwQ0NhVVhZTmRlZ1EzejlhWU41Y2F6S0VuT3BtQUI5VURqUzBKT1RkaTdid2FzTHZfREx5SHBIVUNqejRWUDhqU2hIQ09lWUlBTHYtOFhWbE1tRUZWdkhnbzROZVdqWWdGODVtV1FWdjYtcWQ1YTA5YW9OVV80TkxhZE1ObkZqMWxXdlJrNy1RSnpQYnU4TWN5Nm5NSzQ0N1RkbDRheWZTRFk5dDQ?oc=5",
+   "url_veiculo": "https://www.ascopost.com",
+   "fonte": "The ASCO Post",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-17T16:04:40+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model The ASCO Post",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "skin cancer latest research",
+   "id": "9d5f82065be2148d",
+   "encontrado_em": "2026-12-19T14:52:45+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Melanoma"
+   ],
+   "assunto": "Melanoma",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model The ASCO Post",
+   "titulo": "Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Lee Jung-jae skincare brand — Actor reveals severe acne struggles",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiUWFfajJSSWlhQUZkWHBoczBqNWpLLW1FcDZKVXN1YTM2b3dmc080cWR1d0I4WEh4a0d4MHlIcl9sdU1Tb3pkYkl4QTU1SmpjRjNZLWpIWXdzOEVodEFHN2J4TFA?oc=5",
+   "url_veiculo": "https://en.koreadaily.com",
+   "fonte": "The Korea Daily",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T05:39:50+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Lee Jung-jae skincare brand — Actor reveals severe acne struggles The Korea Daily",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "acne new treatment",
+   "id": "5c59a30aec4c8400",
+   "encontrado_em": "2026-12-19T14:52:45+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Acne"
+   ],
+   "assunto": "Acne",
+   "alerta_seguranca": false,
+   "marketing": true,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -4,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)",
+    "tom publicitário (−3)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡.",
+    "Conteúdo com características de publicidade — não é evidência científica."
+   ],
+   "resumo": "Lee Jung-jae skincare brand — Actor reveals severe acne struggles The Korea Daily",
+   "titulo": "Lee Jung-jae skincare brand — Actor reveals severe acne struggles",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dermatology a Smart Career Choice for Physician Assistants",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmtCUEVxSzdXa1haWjZCYlFJOWpZWmJHOWhIQTNDMjhWOS1YOGJMZkZOUFVzcEQ0elJodnhrWVlvMFNrcXNGM0dSSDZYNGJPV1V6VFFOYUZrTmhBc1h6SUlySkRpYVYxZW9QRG0xV1FVVFlPbVVTNHdyN0tjNzBaQzBUMHRoQjNQZC0yWjlaYXBJbE1jU2I2MlZRT213WVpNZjBBRw?oc=5",
+   "url_veiculo": "https://www.medscape.com",
+   "fonte": "Medscape",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T13:53:39+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dermatology a Smart Career Choice for Physician Assistants Medscape",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology new drug",
+   "id": "9c46884874a25ccc",
+   "encontrado_em": "2026-12-19T14:52:44+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Dermatology a Smart Career Choice for Physician Assistants Medscape",
+   "titulo": "Dermatology a Smart Career Choice for Physician Assistants",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "[Evolution of Regenerative Aesthetics ①] Randomized Controlled Trial Transcends \"Cosmetics\" to Demonstrate Synergy with RF Microneedling",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFTnJCT3VWSUJveEgxdzNKMVU5aWx2a0hlUzhwcGxHQ1NPSFctV0xra1N4a0tHNzF4NFpxX25EeWc5bnlQd0s0WHZmUXFHM3RVMWhLQlcySTBQMFo2YnNnMGZkdXA5eVE?oc=5",
+   "url_veiculo": "https://www.irpharm.com",
+   "fonte": "아이알팜",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-16T23:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "[Evolution of Regenerative Aesthetics ①] Randomized Controlled Trial Transcends \"Cosmetics\" to Demonstrate Synergy with RF Microneedling 아이알팜",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology clinical trial results",
+   "id": "feb119b3fdd015f4",
+   "encontrado_em": "2026-12-19T14:52:44+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Lasers e tecnologias",
+    "Cosméticos / dermocosméticos"
+   ],
+   "assunto": "Lasers e tecnologias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "[Evolution of Regenerative Aesthetics ①] Randomized Controlled Trial Transcends \"Cosmetics\" to Demonstrate Synergy with RF Microneedling 아이알팜",
+   "titulo": "[Evolution of Regenerative Aesthetics ①] Randomized Controlled Trial Transcends \"Cosmetics\" to Demonstrate Synergy with RF Microneedling",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Turn Therapeutics Appoints Martina Porter as Clinical Advisor for Hidradenitis Suppurativa Program as GX-03 Phase 2a Trial Advances",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSlVxdUM4QVpSWktPb1NHS2h0U2hWY3U3OHlGRHhxV084MDVzbnl3X2NNcVQ4dGg1OWl6eURLbmZ4WVE4VjJRcHFGX2NITEw4R004TmFzeFhRV1hyTWplYzRtTkRxd3VnQjlqSGhYTGxaVjhNYmtyWXZTRTdtdnU4RHg5MHFRVWN2MER2b3RYYWE0VjJienBqdGJnaUh6bWh4TmNudWpwNzRPejlCOWdrbDJEblVqZmw1bDR4ak1Ka3dVVG44Z3JZR0pmWTRSX2kydEtKUnRnVV9QTG9kQ3ZnaG82ZnpuNk5ETW5IZzBhdzdHYnVRTFlj?oc=5",
+   "url_veiculo": "https://www.quiverquant.com",
+   "fonte": "Quiver Quantitative",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T12:11:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Turn Therapeutics Appoints Martina Porter as Clinical Advisor for Hidradenitis Suppurativa Program as GX-03 Phase 2a Trial Advances Quiver Quantitative",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology clinical trial results",
+   "id": "760647951fc65d7d",
+   "encontrado_em": "2026-12-19T14:52:44+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Hidradenite supurativa"
+   ],
+   "assunto": "Hidradenite supurativa",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Turn Therapeutics Appoints Martina Porter as Clinical Advisor for Hidradenitis Suppurativa Program as GX-03 Phase 2a Trial Advances Quiver Quantitative",
+   "titulo": "Turn Therapeutics Appoints Martina Porter as Clinical Advisor for Hidradenitis Suppurativa Program as GX-03 Phase 2a Trial Advances",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Study finds smartphone apps fall short in detecting skin cancer",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWpIX3ZmeTVjaWxFUTZEUm55djZSOVEwVTdqYmFWZlNYUnJsc3NISXhITmpLMmtyZWN4UnRZZGZJNk13MkU4QlI4dDQ5Y0hBZ01xODdTTnVVUWo0a1EzeGRMZm5UWGFWYzZydVZKek83am1nSG02bkQwLW5ncE9QZTRNRzlvME5CcERHMFo3OHJPemdXQml5eWFjbklaajRNOXc?oc=5",
+   "url_veiculo": "https://www.harvardhealth.org",
+   "fonte": "Harvard Health",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T05:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Study finds smartphone apps fall short in detecting skin cancer Harvard Health",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "melanoma latest research",
+   "id": "222d07bccea7bbdf",
+   "encontrado_em": "2026-12-19T14:52:44+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Study finds smartphone apps fall short in detecting skin cancer Harvard Health",
+   "titulo": "Study finds smartphone apps fall short in detecting skin cancer",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Khondaya Receives FDA Approval for Severe Sjögren Disease",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmtsLWZ6V3J0WW5paFdua1NtT2dVcmdpR0RVa2pjRDVzMUR3bGFOWnB0ZWpQbG42YzduQi1tY1hwV3NjNmNzVDVlTUJKR1VRTUprZGxpUVR5YmxZMFRuRmM4V2c2OF9qMUUxQ0xLbGo4ZDQ2cFdDNGtjVW84SG52UUpsSlBVcW1UNThYTWVlaDNuSm1tYWtBTXhUa3lWZ01fYnc?oc=5",
+   "url_veiculo": "https://www.dermatologyadvisor.com",
+   "fonte": "Dermatology Advisor",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T05:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Khondaya Receives FDA Approval for Severe Sjögren Disease Dermatology Advisor",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology FDA approval",
+   "id": "ce2b39c7f88404c7",
+   "encontrado_em": "2026-12-19T14:52:43+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Khondaya Receives FDA Approval for Severe Sjögren Disease Dermatology Advisor",
+   "titulo": "Khondaya Receives FDA Approval for Severe Sjögren Disease",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Zasocitinib Tops Deucravacitinib on Skin Clearance in Head-to-Head Phase 3 Trial",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUlRQU1MX3NPTWYtUEhxdk51Ym9JeW1BNWc5SGdod0JxdjdUQzN0aGpqczVsX1NTemZVVDlQRmR4aUlFdm9WX1FlRU1DRlRDX3BSbWtvaU9XNGxacnJrdUJIWkNKRGlsZlNWdzhJbU5BQnpiblctV2dienh3dC1sak52YlZnNTdmcTBpeW9TQjVTWkR5STRpTUZUczM1R1dMenVSekUtZnp2dw?oc=5",
+   "url_veiculo": "https://www.ajmc.com",
+   "fonte": "The American Journal of Managed Care",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T15:47:53+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Zasocitinib Tops Deucravacitinib on Skin Clearance in Head-to-Head Phase 3 Trial The American Journal of Managed Care",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology FDA approval",
+   "id": "49c402dc6aaa3ec3",
+   "encontrado_em": "2026-12-19T14:52:43+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": "em estudo",
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "Zasocitinib Tops Deucravacitinib on Skin Clearance in Head-to-Head Phase 3 Trial The American Journal of Managed Care",
+   "titulo": "Zasocitinib Tops Deucravacitinib on Skin Clearance in Head-to-Head Phase 3 Trial",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico",
+   "fonte_primaria_id": "03f10b004a06c6f8",
+   "fonte_primaria_url": "https://pubmed.ncbi.nlm.nih.gov/43084423/",
+   "fonte_primaria_titulo": "Beyond deucravacitinib: The evolving landscape of oral TYK2 inhibition in psoriasis."
+  },
+  {
+   "titulo_original": "Galleri Becomes First FDA-Approved Multi-Cancer Early Detection Test",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczFnNWdORmFSOTBIZXVpbEhlOGMtOVVjUGVPT3lFVEJTNDdZOWV2SG5VdFBlZ01LTlFCYmozUUx6SWNlMDlSYnE4MXF6TGEyX1hpZ2Y0N0x3al9YWnllTi1tNmJRRHJ0b2RDaVpmMWdDVG04eVdkQlNSamRlR1c2LVZQX2VPamNnRzJVdDd1a1NjRTY2ZjlJUHVtR3FBdG5IQXowbURXLW5RZW8?oc=5",
+   "url_veiculo": "https://www.dermatologyadvisor.com",
+   "fonte": "Dermatology Advisor",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T05:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Galleri Becomes First FDA-Approved Multi-Cancer Early Detection Test Dermatology Advisor",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology FDA approval",
+   "id": "b18df90e6ae8bdc5",
+   "encontrado_em": "2026-12-19T14:52:43+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Galleri Becomes First FDA-Approved Multi-Cancer Early Detection Test Dermatology Advisor",
+   "titulo": "Galleri Becomes First FDA-Approved Multi-Cancer Early Detection Test",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Revolution in Cutaneous Lupus Erythematosus: Therapeutic Targets To Improve Disease Control",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZWS1E1WkoybVNmOXZlUFN5Z2MyX2ZEYVRQWHVIckltZUU4YU5nWXNwekFJY2FDbnYwN2U1S0tUU1psSUZnbDczamp4aXJyU05ZbFNsZGk3UDJwZ2xOZ3R5alkxaFVPdDN4R3oyS3Zoa1A4eTFFLW00LWFpcnZDeFRvd0NfTmRUQUZNTlZZUDRLYm1QRU1SeVZCMGg3a2JGbTJlSWdJdm1tbndYb01B?oc=5",
+   "url_veiculo": "https://www.medscape.com",
+   "fonte": "Medscape",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T16:31:04+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Revolution in Cutaneous Lupus Erythematosus: Therapeutic Targets To Improve Disease Control Medscape",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology FDA approval",
+   "id": "894e392a2977c470",
+   "encontrado_em": "2026-12-19T14:52:43+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Doenças autoimunes"
+   ],
+   "assunto": "Doenças autoimunes",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Revolution in Cutaneous Lupus Erythematosus: Therapeutic Targets To Improve Disease Control Medscape",
+   "titulo": "Revolution in Cutaneous Lupus Erythematosus: Therapeutic Targets To Improve Disease Control",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Commercial fire alarm at Westford dermatology office, Westford MA",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGhOcDFqUzZhLUN4ZlhmLVpHb19RNUUzSXBrVkRKN2c0QXVsa1VGdExRSHdWWHJSMmdJZm84VjR3Slo0djNKZ2VCSmRyZGFOdjlPd1VaX19Ca0ljTndzb3E4TTZ2R2ViX1hSNGNWcWEtamhQQ202MEJoQXVPc0JYbEVEdC1oZE5LcjlKbll5ekszT01qblhVV2cxMkJ5enlqZVUxUW13QVNERVhvcnZGdGRpZ2t5MjBkSWtVeVRHNA?oc=5",
+   "url_veiculo": "https://www.newsbreak.com",
+   "fonte": "NewsBreak: Local News & Alerts",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T08:51:21+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Commercial fire alarm at Westford dermatology office, Westford MA NewsBreak: Local News & Alerts",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology safety alert",
+   "id": "ea72af7979429fa6",
+   "encontrado_em": "2026-12-19T14:52:43+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 4,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": -1,
+   "justificativa_relevancia": [
+    "fonte: imprensa geral (-1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Commercial fire alarm at Westford dermatology office, Westford MA NewsBreak: Local News & Alerts",
+   "titulo": "Commercial fire alarm at Westford dermatology office, Westford MA",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Rocatinlimab demonstrates clinical and biomarker responses in Japanese patients with atopic dermatitis: Post hoc analysis from a Phase 2b trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212212/",
+   "url_doi": "https://doi.org/10.1016/j.jdermsci.2026.12.002",
+   "fonte": "Journal of dermatological science",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-08T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "BACKGROUND: Rocatinlimab is an anti-OX40 receptor antibody that modulates pathogenic T-cells. A global Phase 2b study (NCT03703102) demonstrated promising efficacy in atopic dermatitis (AD), but transcriptomic changes in inflammatory biomarkers were not assessed.\nOBJECTIVE: This post hoc analysis investigated clinical and biomarker outcomes in Japanese patients with moderate-to-severe AD.\nMETHODS: A double-blind period (to Week [W] 18) was followed by an active-treatment extension period (W18-36) and an off-treatment follow-up period (W36-56). Patients (n = 150) were randomized (1:1:1:1:1) to receive subcutaneous rocatinlimab 150 mg every 4 weeks (Q4W), 600 mg Q4W, 300 mg Q2W, 600 mg Q2W, or placebo.\nRESULTS: The post hoc full analysis set included 147 patients. Reductions in Eczema Area Severity Index and pruritus numerical rating scale scores from baseline were observed to W36 and maintained off-treatment (to W56). Biomarkers were assessed for consenting patients. High levels of OX40 receptor occupancy and reductions in OX40 + T helper (Th) cells in peripheral blood were observed to W52. Blood concentrations of inflammatory markers (TARC, IgE, eosinophils, and LDH) were reduced across doses to W56. Gene signatures associated with Th1, Th2, Th17, and Th22 cells, and molecules related to tissue resident memory T cells and epidermal barrier functions, were modulated in skin versus baseline.\nCONCLUSIONS: Alongside sustained response in skin, rocatinlimab demonstrated selective inhibition and reduction of OX40 receptor-expressing activated T cells in this Phase 2 Japanese cohort. Given the shared cytokine profiles in AD, these biomarker results may be generalizable beyond Asian populations.",
+   "identificadores": {
+    "pmid": "43212212",
+    "doi": "10.1016/j.jdermsci.2026.12.002",
+    "nct": "NCT03703102"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Journal of dermatological science",
+   "consulta": "(dermatitis, atopic[mh] OR atopic dermatitis[ti]) AND (phase",
+   "id": "f325901b502d64eb",
+   "encontrado_em": "2026-12-19T14:52:42+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "ensaio clínico",
+   "status_terapia": "em estudo",
+   "assuntos": [
+    "Dermatite atópica"
+   ],
+   "assunto": "Dermatite atópica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 3,
+   "justificativa_relevancia": [
+    "evidência: ensaio clínico (+2)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Alongside sustained response in skin, rocatinlimab demonstrated selective inhibition and reduction of OX40 receptor-expressing activated T cells in this Phase 2 Japanese cohort. Given the shared cytokine profiles in AD, these biomarker results may be generalizable beyond Asian populations.",
+   "titulo": "Rocatinlimab demonstrates clinical and biomarker responses in Japanese patients with atopic dermatitis: Post hoc analysis from a Phase 2b trial.",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Preparation Method Influences Platelet-Rich Plasma Quality and Six-Month Outcomes in Androgenetic Alopecia: A Multicentre Randomized Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210366/",
+   "url_doi": "https://doi.org/10.1111/jocd.12682",
+   "fonte": "Dermatology and therapy",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "INTRODUCTION: Platelet-rich plasma (PRP) is increasingly used to treat androgenetic alopecia (AGA), but preparation methods vary markedly and may contribute to inconsistent clinical outcomes. In this study, we compared three PRP preparation methods for efficacy, product quality, preparation efficiency and safety.\nMETHODS: In this multicentre, randomized, assessor-blinded, three-arm trial, 99 adults with AGA were allocated to one of three PRP preparation groups: conventional citrate-tube double-spin PRP preparation method (group A), three-chamber separator double-spin PRP preparation method (group B) or two-chamber separator single-spin PRP preparation method (group C). Scalp injections (target: 3.0 mL/session) were administered at months 0, 1 and 3, with a 6-month follow-up. The primary endpoint was change in target-area terminal hair density at month 6. A linear mixed-effects model included treatment group, time, group-by-time interaction, baseline terminal hair density and centre. Group C versus group A (C-versus-A) was the prespecified confirmatory contrast.\nRESULTS: Of the 99 adults allotted to the treatment groups, 97 had assessments at the month-6 time point. Mean (standard deviation) terminal hair density increases were 8.2 (10.7), 16.2 (10.9) and 22.2 (12.8) hairs/cm2 in groups A, B and C, respectively. The adjusted C-versus-A difference was 14.0 hairs/cm2 (95% confidence interval 10.1-17.9; Holm-adjusted p < 0.001); the group-by-time interaction was significant (p < 0.001). Mean platelet recovery was 12.2%, 22.0% and 40.4%, and preparation time was 31.1, 26.8 and 14.7 min in groups A, B and C, respectively (both p < 0.001). PRP platelet concentrations were 265.4, 462.1 and 792.3 × 109/L in groups A, B and C, respectively; erythrocyte residual rate decreased, and leukocyte content was lowest in A, and P-selectin (CD62P) expression did not differ between groups (p = 0.797). No serious adverse events occurred.\nCONCLUSION: Among the workflows tested, treatment with PRP obtained with the two-chamber single-spin method produced greater 6-month terminal hair density improvement, had higher platelet recovery and had shorter preparation time than that with PRP obtained with the conventional citrate-tube method, without a detectable increase in CD62P expression.\nTRIAL REGISTRATION: Medical Research Registration Information System (Registration No. MR-44-25-073909).",
+   "identificadores": {
+    "pmid": "43210366",
+    "doi": "10.1111/jocd.12682"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatology and therapy",
+   "consulta": "(alopecia[ti]) AND (trial[tiab] OR guideline[pt] OR meta-ana",
+   "id": "f6f468d27defe628",
+   "encontrado_em": "2026-12-19T14:52:42+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "ensaio clínico randomizado",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias",
+    "Couro cabeludo"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: ensaio clínico randomizado (+3)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Among the workflows tested, treatment with PRP obtained with the two-chamber single-spin method produced greater 6-month terminal hair density improvement, had higher platelet recovery and had shorter preparation time than that with PRP obtained with the conventional citrate-tube method, without a detectable increase in CD62P expression.",
+   "titulo": "Preparation Method Influences Platelet-Rich Plasma Quality and Six-Month Outcomes in Androgenetic Alopecia: A Multicentre Randomized Trial.",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Combining highlighter pen with ultraviolet dermoscopy to enhance the visualization of follicular openings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211783/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.10.125",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211783",
+    "doi": "10.1016/j.jaad.2026.10.125"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "(dermoscopy[mh] OR dermoscop*[ti] OR dermatoscop*[ti])",
+   "id": "2c418097b801b9b4",
+   "encontrado_em": "2026-12-19T14:52:42+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatoscopia",
+    "Fotoproteção / protetor solar"
+   ],
+   "assunto": "Dermatoscopia",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Combining highlighter pen with ultraviolet dermoscopy to enhance the visualization of follicular openings.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Dermatology Times’ Top 10 Social Media Posts of 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2l6cHlXVlZkNFRYVmtxQjNKaFVJMG54elZkVnNLTEpqWVRPVlJpay1QUENMRVBsYVRWME5rNDZudl9GamNDT2pnb1gxV0gwU1pUWHEtNUJMTDF6T1N0X25Ud0JuYy1iSWFWV3RBeENOMDNLdS03d2I4Mkdpc002TWl2Z2IxbUZvUWhBRjdCaENOYlU?oc=5",
+   "url_veiculo": "https://www.dermatologytimes.com",
+   "fonte": "Dermatology Times",
+   "agregador": "Google News",
+   "tipo_fonte": "noticia",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T19:06:44+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Dermatology Times’ Top 10 Social Media Posts of 2026 Dermatology Times",
+   "identificadores": {},
+   "tipos_publicacao": [],
+   "periodico": null,
+   "consulta": "dermatology FDA approval",
+   "id": "8dd4f964f69a44ac",
+   "encontrado_em": "2026-12-19T14:52:42+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 3,
+   "tipo_evidencia": "notícia",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": false,
+   "pontuacao": 0,
+   "justificativa_relevancia": [
+    "fonte: imprensa médica especializada (+0)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Notícia sem fonte primária confirmada: relevância limitada a 🟡."
+   ],
+   "resumo": "Dermatology Times’ Top 10 Social Media Posts of 2026 Dermatology Times",
+   "titulo": "Dermatology Times’ Top 10 Social Media Posts of 2026",
+   "limitacoes": [
+    "Informação de imprensa — conferir na fonte original antes de usar profissionalmente."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Surgical Management of Pediatric Dermatofibrosarcoma Protuberans: A Systematic Review of Mohs Micrographic Surgery and Wide Local Excision.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210812/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005513",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "BACKGROUND: Dermatofibrosarcoma protuberans (DFSP) is a rare, locally aggressive soft tissue sarcoma. Pediatric cases represent a small minority of diagnoses, and the optimal surgical approach in children remains unclear. This systematic review evaluates surgical management strategies and oncologic outcomes in pediatric DFSP, with emphasis on Mohs micrographic surgery (MMS) and wide local excision (WLE).\nMETHODS: A systematic search of PubMed/MEDLINE, Web of Science, and Cochrane CENTRAL was performed through March 2026 following PRISMA guidelines. Studies reporting surgical outcomes in pediatric patients (younger than 18 years) with DFSP were included. Recurrence outcomes were summarized descriptively by surgical modality and margin status.\nRESULTS: Nine studies comprising 128 pediatric patients met inclusion criteria. Treatment modalities included MMS (n = 19) and WLE (n = 108). Overall recurrence occurred in 6 of 128 patients (5%), exclusively in cases with involved or inadequate margins within a single cohort. No recurrences were observed among patients with clear margins in any study, regardless of surgical modality. Achieving clear margins with WLE frequently required re-excision, increasing surgical morbidity.\nCONCLUSION: Both MMS and WLE achieve low recurrence rates in pediatric DFSP when clear margins are obtained. However, WLE frequently required additional procedures to achieve negative margins. MMS offers the advantages of real-time margin assessment, tissue preservation, and higher likelihood of single-procedure complete excision, supporting its use when feasible.",
+   "identificadores": {
+    "pmid": "43210812",
+    "doi": "10.1097/dss.0000000000005513"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "0bc07f4f2ccac84b",
+   "encontrado_em": "2026-12-19T14:52:41+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "revisão sistemática",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia pediátrica"
+   ],
+   "assunto": "Dermatologia pediátrica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: revisão sistemática (+3)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Both MMS and WLE achieve low recurrence rates in pediatric DFSP when clear margins are obtained. However, WLE frequently required additional procedures to achieve negative margins. MMS offers the advantages of real-time margin assessment, tissue preservation, and higher likelihood of single-procedure complete excision, supporting its use when feasible.",
+   "titulo": "Surgical Management of Pediatric Dermatofibrosarcoma Protuberans: A Systematic Review of Mohs Micrographic Surgery and Wide Local Excision.",
+   "limitacoes": [],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Herpes Zoster Ophthalmicus Masquerading as Postoperative Infection After Mohs Micrographic Surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210668/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005516",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210668",
+    "doi": "10.1097/dss.0000000000005516"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "96481badd3c64257",
+   "encontrado_em": "2026-12-19T14:52:41+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Infecções cutâneas"
+   ],
+   "assunto": "Infecções cutâneas",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Herpes Zoster Ophthalmicus Masquerading as Postoperative Infection After Mohs Micrographic Surgery.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Atrophic Scarring of the Nasal Alar Complex Following Long-Pulsed 1064 nm Nd:YAG Vascular Laser Treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210665/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005517",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210665",
+    "doi": "10.1097/dss.0000000000005517"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "4cab51a43cc83060",
+   "encontrado_em": "2026-12-19T14:52:41+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Lasers e tecnologias"
+   ],
+   "assunto": "Lasers e tecnologias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Atrophic Scarring of the Nasal Alar Complex Following Long-Pulsed 1064 nm Nd:YAG Vascular Laser Treatment.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Exosomes in Acne and Atrophic Acne Scars: From Cellular Signaling to Therapeutic Potential.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211911/",
+   "url_doi": "https://doi.org/10.1016/j.clindermatol.2026.12.016",
+   "fonte": "Clinics in dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Adjunctive exosome-based preparations may improve outcomes after procedural treatment of atrophic acne scars, while applications for active acne and post-inflammatory hyperpigmentation remain earlier in development. This narrative review examines extracellular-vesicle signaling in acne and evaluates therapeutic evidence, focusing on laser resurfacing and microneedling radiofrequency (MNRF). Proposed actions include modulation of inflammation, angiogenesis, fibroblast function, and extracellular matrix remodeling. In a randomized, double-blind, split-face trial of 25 patients, both sides received fractional carbon dioxide laser; adipose-derived exosome gel produced greater 12-week acne-scar score improvement than control gel (32.5% versus 19.9%; a 12.6-percentage-point difference; p < 0.01). The exosome-treated side also showed milder erythema and modestly shorter patient-reported downtime (4.1 versus 4.3 days). Other resurfacing studies reported less crusting or earlier re-epithelialization with vesicle-containing adjuncts, supporting a potential role in postprocedural recovery. Such recovery may facilitate longer-term tissue remodeling, although its contribution to the final aesthetic outcome has not been established. A small series combining microneedling with a bacterial vesicle preparation described improvements in active acne, pigmentation, and scar grading; an uncontrolled 22-patient series of needle radiofrequency plus topical exosomes reported improved acne severity. Evidence for adding exosomes specifically to MNRF for atrophic acne scars remains limited. Product heterogeneity, concurrent procedures, and short follow-up warrant standardized, procedure-matched trials assessing healing, scar outcomes, and safety.",
+   "identificadores": {
+    "pmid": "43211911",
+    "doi": "10.1016/j.clindermatol.2026.12.016"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Clinics in dermatology",
+   "consulta": "(acne vulgaris[mh] OR acne[ti]) AND (randomized[tiab] OR tri",
+   "id": "138c48d1ec2efe94",
+   "encontrado_em": "2026-12-19T14:52:41+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": "em estudo",
+   "assuntos": [
+    "Acne",
+    "Hiperpigmentação / melasma",
+    "Lasers e tecnologias"
+   ],
+   "assunto": "Acne",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "Adjunctive exosome-based preparations may improve outcomes after procedural treatment of atrophic acne scars, while applications for active acne and post-inflammatory hyperpigmentation remain earlier in development. This narrative review examines extracellular-vesicle signaling in acne and evaluates therapeutic evidence, focusing on laser resurfacing and microneedling radiofrequency (MNRF). Proposed actions include modulation of inflammation, angiogenesis, fibroblast function, and…",
+   "titulo": "Exosomes in Acne and Atrophic Acne Scars: From Cellular Signaling to Therapeutic Potential.",
+   "limitacoes": [
+    "Amostra pequena (n≈25)."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Evaluating Human Papillomavirus Vaccination and Squamous Cell Carcinoma Risk in Transplant Recipients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210845/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005511",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210845",
+    "doi": "10.1097/dss.0000000000005511"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "ca8e5ae891d1f78f",
+   "encontrado_em": "2026-12-19T14:52:40+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Carcinoma espinocelular"
+   ],
+   "assunto": "Carcinoma espinocelular",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Evaluating Human Papillomavirus Vaccination and Squamous Cell Carcinoma Risk in Transplant Recipients.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Reconstruction of a Defect Spanning the Lateral Canthus and Upper and Lower Eyelids.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210842/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005505",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210842",
+    "doi": "10.1097/dss.0000000000005505"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "be87ec6d002298bd",
+   "encontrado_em": "2026-12-19T14:52:40+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Reconstruction of a Defect Spanning the Lateral Canthus and Upper and Lower Eyelids.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Stage-Based Coding Structure and the Interpretation of Productivity Metrics in Mohs Surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210838/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005504",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210838",
+    "doi": "10.1097/dss.0000000000005504"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "a757a87a6f4668e9",
+   "encontrado_em": "2026-12-19T14:52:40+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Stage-Based Coding Structure and the Interpretation of Productivity Metrics in Mohs Surgery.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Systemic Corticosteroids Before Immune Checkpoint Inhibitor Therapy for Merkel Cell Carcinoma May be Associated With Worse Survival.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210827/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005512",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210827",
+    "doi": "10.1097/dss.0000000000005512"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "2d8d7979d281af25",
+   "encontrado_em": "2026-12-19T14:52:40+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Systemic Corticosteroids Before Immune Checkpoint Inhibitor Therapy for Merkel Cell Carcinoma May be Associated With Worse Survival.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Toward a risk-stratified algorithm for post-procedure eruptive keratoacanthomas.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211788/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.148",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211788",
+    "doi": "10.1016/j.jaad.2026.09.148"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "d178d94dc89f3a4d",
+   "encontrado_em": "2026-12-19T14:52:39+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Toward a risk-stratified algorithm for post-procedure eruptive keratoacanthomas.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Recent Legislative Changes and Impact on Dermatology Students Taking Research Years.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211787/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.151",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211787",
+    "doi": "10.1016/j.jaad.2026.09.151"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "fedbd2a319d63207",
+   "encontrado_em": "2026-12-19T14:52:39+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Recent Legislative Changes and Impact on Dermatology Students Taking Research Years.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Therapeutic Target of Interleukin-15 and Role of LAMP3+CCR7+IL-15+ Dendritic Cells in Atopic Dermatitis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211924/",
+   "url_doi": "https://doi.org/10.1016/j.jid.2026.11.772",
+   "fonte": "The Journal of investigative dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "Interleukin-15 (IL-15) is a key regulator of immune responses implicated in inflammatory disorders such as celiac disease and eosinophilic esophagitis. Its role in atopic dermatitis (AD) remains unclear. We investigated IL-15's contribution to AD-associated inflammation and whether targeting IL-15 could reduce disease severity. IL15 mRNA and protein levels were quantified in serum, lesional and non-lesional AD skin, and healthy controls. Public AD transcriptomic datasets were analyzed to assess IL15 expression and cellular sources. IL-15 transpresentation impact on cytokine production by activated T-cell was evaluated, and the effect of IL-15 blockade was assessed. Efficacy of an anti-IL-15 antibody was evaluated in ex vivo AD skin and a murine AD model. IL-15 levels were elevated in serum and lesional AD skin, primarily produced by LAMP3+CCR7+ dendritic cells. IL-15 transpresentation to CD3/28-activated T-cells induced an a broad inflammatory cytokine profile. IL-15 blockade reduced inflammation ex vivo and disease severity in the murine AD model, supporting IL-15 as a potential therapeutic target in AD. This study highlights the key role of IL-15 in the physiopathology of AD and its potential as a therapeutic target.",
+   "identificadores": {
+    "pmid": "43211924",
+    "doi": "10.1016/j.jid.2026.11.772"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The Journal of investigative dermatology",
+   "consulta": "periódico J Invest Dermatol",
+   "id": "500631b5beed84e1",
+   "encontrado_em": "2026-12-19T14:52:39+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "estudo experimental (pré-clínico)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatite atópica"
+   ],
+   "assunto": "Dermatite atópica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Resultado pré-clínico: não representa tratamento estabelecido."
+   ],
+   "resumo": "Interleukin-15 (IL-15) is a key regulator of immune responses implicated in inflammatory disorders such as celiac disease and eosinophilic esophagitis. Its role in atopic dermatitis (AD) remains unclear. We investigated IL-15's contribution to AD-associated inflammation and whether targeting IL-15 could reduce disease severity.",
+   "titulo": "Therapeutic Target of Interleukin-15 and Role of LAMP3+CCR7+IL-15+ Dendritic Cells in Atopic Dermatitis.",
+   "limitacoes": [
+    "Estudo em laboratório/animais: resultados podem não se repetir em humanos."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Reconstruction of a Large Multisubunit Defect of the Upper Cutaneous Lip, Medial Cheek, Apical Triangle, and Alar Base.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210854/",
+   "url_doi": "https://doi.org/10.1097/dss.0000000000005510",
+   "fonte": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43210854",
+    "doi": "10.1097/dss.0000000000005510"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+   "consulta": "periódico Dermatol Surg",
+   "id": "04b3d7d02e231b68",
+   "encontrado_em": "2026-12-19T14:52:39+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 2,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Reconstruction of a Large Multisubunit Defect of the Upper Cutaneous Lip, Medial Cheek, Apical Triangle, and Alar Base.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Rethinking oral minoxidil: is it time for a shift toward split-dosing regimens?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211793/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.06.159",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211793",
+    "doi": "10.1016/j.jaad.2026.06.159"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "7478968f5e157fc5",
+   "encontrado_em": "2026-12-19T14:52:38+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Rethinking oral minoxidil: is it time for a shift toward split-dosing regimens?",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Prognostic Significance of Sentinel Lymph Node Micrometastasis in Merkel Cell Carcinoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211792/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.12.047",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211792",
+    "doi": "10.1016/j.jaad.2026.12.047"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "815a2bbc21b6afb5",
+   "encontrado_em": "2026-12-19T14:52:38+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 3,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Prognostic Significance of Sentinel Lymph Node Micrometastasis in Merkel Cell Carcinoma.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Reflections on \"Pregnancy Outcomes in Biologic-Exposed Psoriasis Patients: A Large Cohort Study of Real-World Safety\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211791/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.153",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211791",
+    "doi": "10.1016/j.jaad.2026.09.153"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "b82d4304218ab591",
+   "encontrado_em": "2026-12-19T14:52:38+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Psoríase",
+    "Dermatologia na gestação"
+   ],
+   "assunto": "Psoríase",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Reflections on \"Pregnancy Outcomes in Biologic-Exposed Psoriasis Patients: A Large Cohort Study of Real-World Safety\".",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Can Baseline Severity Guide Systemic Treatment Selection in Pediatric Alopecia Areata?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211790/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.147",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211790",
+    "doi": "10.1016/j.jaad.2026.09.147"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "f618c164f7e82720",
+   "encontrado_em": "2026-12-19T14:52:38+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias",
+    "Dermatologia pediátrica"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Can Baseline Severity Guide Systemic Treatment Selection in Pediatric Alopecia Areata?",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Anatomic site and patient clustering in Muir-Torre-associated sebaceous carcinoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211798/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.10.124",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211798",
+    "doi": "10.1016/j.jaad.2026.10.124"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "bc8ca5905f931468",
+   "encontrado_em": "2026-12-19T14:52:37+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Anatomic site and patient clustering in Muir-Torre-associated sebaceous carcinoma.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Beyond Target Attainment: Interpreting Composite Treat-to-Target Outcomes in Atopic Dermatitis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211797/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.149",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211797",
+    "doi": "10.1016/j.jaad.2026.09.149"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "0174513e76cf674e",
+   "encontrado_em": "2026-12-19T14:52:37+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatite atópica"
+   ],
+   "assunto": "Dermatite atópica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Beyond Target Attainment: Interpreting Composite Treat-to-Target Outcomes in Atopic Dermatitis.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Serum Granzyme B and Repigmentation After Suction Blister Epidermal Grafting in Stable Vitiligo: Considerations for Clinical Application.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211796/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.156",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211796",
+    "doi": "10.1016/j.jaad.2026.09.156"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "dbbdbff19ac33a76",
+   "encontrado_em": "2026-12-19T14:52:37+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Vitiligo"
+   ],
+   "assunto": "Vitiligo",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Serum Granzyme B and Repigmentation After Suction Blister Epidermal Grafting in Stable Vitiligo: Considerations for Clinical Application.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Re: \"Real-world outcomes of 24-week abrocitinib tapering in moderate-to-severe atopic dermatitis: Feasibility and regimen comparison\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211795/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.10.127",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211795",
+    "doi": "10.1016/j.jaad.2026.10.127"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "b2a7f5f198667665",
+   "encontrado_em": "2026-12-19T14:52:37+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [
+    {
+     "fonte": "Journal of the American Academy of Dermatology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211789",
+     "tipo_fonte": "periodico",
+     "visto_em": "2026-12-19T14:52:39+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatite atópica"
+   ],
+   "assunto": "Dermatite atópica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Re: \"Real-world outcomes of 24-week abrocitinib tapering in moderate-to-severe atopic dermatitis: Feasibility and regimen comparison\".",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Is Metformin Response in CCCA Truly Independent of Insulin Resistance?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211794/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.10.123",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211794",
+    "doi": "10.1016/j.jaad.2026.10.123"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "97a46d0bc02eed70",
+   "encontrado_em": "2026-12-19T14:52:37+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Is Metformin Response in CCCA Truly Independent of Insulin Resistance?",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Treatment-Free Remission Is Not Synonymous With Disease Modification: Interpreting the STEPIn Findings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211804/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.155",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211804",
+    "doi": "10.1016/j.jaad.2026.09.155"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "b4d82de7142bbb9b",
+   "encontrado_em": "2026-12-19T14:52:36+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Treatment-Free Remission Is Not Synonymous With Disease Modification: Interpreting the STEPIn Findings.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Response to Zhu et al., \"LABD97 in bullous pemphigoid: detection is only the beginning\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211803/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.12.048",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211803",
+    "doi": "10.1016/j.jaad.2026.12.048"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "10dc9968e72913ab",
+   "encontrado_em": "2026-12-19T14:52:36+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [
+    {
+     "fonte": "Journal of the American Academy of Dermatology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211802",
+     "tipo_fonte": "periodico",
+     "visto_em": "2026-12-19T14:52:36+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Doenças bolhosas"
+   ],
+   "assunto": "Doenças bolhosas",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Response to Zhu et al., \"LABD97 in bullous pemphigoid: detection is only the beginning\".",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "From prognostic associations to treatment decisions in rituximab-treated pemphigus.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211799/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.11.116",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211799",
+    "doi": "10.1016/j.jaad.2026.11.116"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "b9932f2c20910382",
+   "encontrado_em": "2026-12-19T14:52:36+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Doenças bolhosas"
+   ],
+   "assunto": "Doenças bolhosas",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "From prognostic associations to treatment decisions in rituximab-treated pemphigus.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Reply to: \"Ivarmacitinib for the treatment of adults with severe alopecia areata: Results from a phase 3 trial\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211809/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.10.131",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211809",
+    "doi": "10.1016/j.jaad.2026.10.131"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "9470f720b712aa4e",
+   "encontrado_em": "2026-12-19T14:52:35+00:00",
+   "relatorios": [],
+   "ideia_conteudo": {
+    "tema": "Alopecias: Reply to: \"Ivarmacitinib for the treatment of adults with severe alopecia areata: Results from a phase 3…",
+    "formato": "Reel",
+    "gancho": "O que a ciência trouxe de novo sobre alopecias?",
+    "mensagem_principal": "",
+    "o_que_o_publico_precisa_entender": "Contexto do tipo de evidência: ensaio clínico randomizado; status: em estudo. Não substitui avaliação individual com dermatologista.",
+    "cta": "Salve para consultar depois e leve suas dúvidas à consulta.",
+    "fonte_medica": "Journal of the American Academy of Dermatology (2026-12-18). DOI: 10.1016/j.jaad.2026.10.131 https://pubmed.ncbi.nlm.nih.gov/43211809/",
+    "origem": "rascunho automático (sem IA) — revisar antes de usar"
+   },
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "ensaio clínico randomizado",
+   "status_terapia": "em estudo",
+   "assuntos": [
+    "Alopecias"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 5,
+   "justificativa_relevancia": [
+    "evidência: ensaio clínico randomizado (+3)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "relevante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Reply to: \"Ivarmacitinib for the treatment of adults with severe alopecia areata: Results from a phase 3 trial\".",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Splitting the difference: frequency and dose in oral minoxidil treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211808/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.11.114",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211808",
+    "doi": "10.1016/j.jaad.2026.11.114"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "245b641afe91a14b",
+   "encontrado_em": "2026-12-19T14:52:35+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Splitting the difference: frequency and dose in oral minoxidil treatment.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Letter from the editor: Herd immunity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211807/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.12.050",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211807",
+    "doi": "10.1016/j.jaad.2026.12.050"
+   },
+   "tipos_publicacao": [
+    "Editorial"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "43c75a0c7f36e3d0",
+   "encontrado_em": "2026-12-19T14:52:35+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Letter from the editor: Herd immunity.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Response to Tran et al.'s \"Immunotherapy Utilization and Survival in Metastatic Merkel Cell Carcinoma with Known vs Unknown Primary Tumors: A National Cancer Database Study\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211806/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.08.150",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211806",
+    "doi": "10.1016/j.jaad.2026.08.150"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "1ff116c83b3ad86c",
+   "encontrado_em": "2026-12-19T14:52:35+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Response to Tran et al.'s \"Immunotherapy Utilization and Survival in Metastatic Merkel Cell Carcinoma with Known vs Unknown Primary Tumors: A National Cancer Database Study\".",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Disease State and Treatment Response Are Not Interchangeable in Severe Adolescent Alopecia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211805/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.158",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43211805",
+    "doi": "10.1016/j.jaad.2026.09.158"
+   },
+   "tipos_publicacao": [
+    "Letter"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "3137e074b5047613",
+   "encontrado_em": "2026-12-19T14:52:35+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "carta/editorial (opinião)",
+   "status_terapia": null,
+   "assuntos": [
+    "Alopecias"
+   ],
+   "assunto": "Alopecias",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Disease State and Treatment Response Are Not Interchangeable in Severe Adolescent Alopecia.",
+   "limitacoes": [
+    "Baixo nível de evidência (caso isolado/opinião).",
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Jordans' Anomaly.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43209503/",
+   "url_doi": "https://doi.org/10.1093/bjd/ljag540",
+   "fonte": "The British journal of dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43209503",
+    "doi": "10.1093/bjd/ljag540"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The British journal of dermatology",
+   "consulta": "periódico Br J Dermatol",
+   "id": "57158a7af12b264c",
+   "encontrado_em": "2026-12-19T14:52:34+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 3,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Jordans' Anomaly.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Lupus Miliaris Disseminatus Faciei.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43209155/",
+   "url_doi": "https://doi.org/10.1093/bjd/ljag520",
+   "fonte": "The British journal of dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-17T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43209155",
+    "doi": "10.1093/bjd/ljag520"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The British journal of dermatology",
+   "consulta": "periódico Br J Dermatol",
+   "id": "543d398bc6acdbdf",
+   "encontrado_em": "2026-12-19T14:52:34+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "artigo científico (tipo não especificado)",
+   "status_terapia": null,
+   "assuntos": [
+    "Doenças autoimunes"
+   ],
+   "assunto": "Doenças autoimunes",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 3,
+   "justificativa_relevancia": [
+    "evidência: artigo científico (tipo não especificado) (+1)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "Lupus Miliaris Disseminatus Faciei.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "The BEACON platform trial in atopic dermatitis: a new blueprint for evaluating therapeutics in dermatology.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43209071/",
+   "url_doi": "https://doi.org/10.1093/bjd/ljag512",
+   "fonte": "The British journal of dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43209071",
+    "doi": "10.1093/bjd/ljag512"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The British journal of dermatology",
+   "consulta": "periódico Br J Dermatol",
+   "id": "9cab2a984b6140ca",
+   "encontrado_em": "2026-12-19T14:52:34+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "ensaio clínico",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatite atópica"
+   ],
+   "assunto": "Dermatite atópica",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 4,
+   "justificativa_relevancia": [
+    "evidência: ensaio clínico (+2)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "The BEACON platform trial in atopic dermatitis: a new blueprint for evaluating therapeutics in dermatology.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "British Association of Dermatologists and British Society for Rheumatology living guideline for managing people with Behçets 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43209006/",
+   "url_doi": "https://doi.org/10.1093/bjd/ljag525",
+   "fonte": "The British journal of dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-18T00:00:00+00:00",
+   "indexado_em": "2026-12-18T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43209006",
+    "doi": "10.1093/bjd/ljag525"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The British journal of dermatology",
+   "consulta": "periódico Br J Dermatol",
+   "id": "cf4a9566cc930da8",
+   "encontrado_em": "2026-12-19T14:52:34+00:00",
+   "relatorios": [],
+   "ideia_conteudo": {
+    "tema": "Dermatologia geral: British Association of Dermatologists and British Society for Rheumatology living guideline for managing…",
+    "formato": "Carrossel",
+    "gancho": "O que a ciência trouxe de novo sobre dermatologia geral?",
+    "mensagem_principal": "",
+    "o_que_o_publico_precisa_entender": "Contexto do tipo de evidência: guideline. Não substitui avaliação individual com dermatologista.",
+    "cta": "Salve para consultar depois e leve suas dúvidas à consulta.",
+    "fonte_medica": "The British journal of dermatology (2026-12-18). DOI: 10.1093/bjd/ljag525 https://pubmed.ncbi.nlm.nih.gov/43209006/",
+    "origem": "rascunho automático (sem IA) — revisar antes de usar"
+   },
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "guideline",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 6,
+   "justificativa_relevancia": [
+    "evidência: guideline (+4)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "relevante",
+   "observacoes_validacao": [],
+   "resumo": "",
+   "titulo": "British Association of Dermatologists and British Society for Rheumatology living guideline for managing people with Behçets 2026.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Correction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212703/",
+   "url_doi": "https://doi.org/10.1016/j.jaad.2026.09.067",
+   "fonte": "Journal of the American Academy of Dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-09-19T00:00:00+00:00",
+   "indexado_em": "2026-12-19T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "",
+   "identificadores": {
+    "pmid": "43212703",
+    "doi": "10.1016/j.jaad.2026.09.067"
+   },
+   "tipos_publicacao": [
+    "Published Erratum"
+   ],
+   "periodico": "Journal of the American Academy of Dermatology",
+   "consulta": "periódico J Am Acad Dermatol",
+   "id": "ecee86daeb32bb30",
+   "encontrado_em": "2026-12-19T14:52:34+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "conteudo_antigo": true,
+   "nivel_fonte": 2,
+   "tipo_evidencia": "errata",
+   "status_terapia": null,
+   "assuntos": [
+    "Dermatologia geral"
+   ],
+   "assunto": "Dermatologia geral",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 1,
+   "justificativa_relevancia": [
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "baixa",
+   "observacoes_validacao": [
+    "Conteúdo antigo (publicado em 19/09/2026) — não é novidade."
+   ],
+   "resumo": "",
+   "titulo": "Correction.",
+   "limitacoes": [
+    "Resumo não disponível no PubMed — leitura do texto completo necessária."
+   ],
+   "modo_analise": "heuristico"
+  },
+  {
+   "titulo_original": "Patient-Reported Outcome Measures and Patient-Reported Experience Measures in keratinocyte cancers: A scoping review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213306/",
+   "url_doi": "https://doi.org/10.1093/bjd/ljag539",
+   "fonte": "The British journal of dermatology",
+   "agregador": "PubMed",
+   "tipo_fonte": "periodico",
+   "idioma": "en",
+   "publicado_em": "2026-12-17T00:00:00+00:00",
+   "indexado_em": "2026-12-19T00:00:00+00:00",
+   "atualizado_em": null,
+   "resumo_original": "BACKGROUND: There is a proliferation of patient-reported outcome and experience measures used in keratinocyte cancer studies. Determining the most appropriate to use is needed to maximise utility of evidence for care and research value.\nMETHODS: A scoping review across key databases (inception-April 2026) for interventional, cohort and cross-sectional studies that evaluated keratinocyte cancer care using patient-reported outcome and experience measures. Data were summarized descriptively.\nRESULTS: Eighty studies used 32 instruments (28 patient-reported outcome measures; four patient-reported experience measures), the most frequently being: Skin Cancer Index (18%), FACE-Q Skin Cancer Module (13%), Skindex (12%), Dermatology Life Quality Index (10%), and Short Form Health Survey 12- or 20-Item (6%). EuroQol-5D, Global Rating of Change Scale and 15-Dimensions Health-related quality of life scale provided direct utility scoring for health economic analysis. Validation studies were found for 29 instruments; with only 8 of these validated in skin cancer populations. Data collection methods varied by location (in-person, post, phone), format (paper, electronic), timepoints, open-access costs, and languages.\nCONCLUSIONS AND RELEVANCE: Considerable heterogeneity exists in patient-reported outcome and experience measures used in keratinocyte cancer studies, limiting comparability and application to clinical and policy decision-making. We provide guidance supporting selection of instruments across clinical care, research, and health technology assessment, according to study goals.",
+   "identificadores": {
+    "pmid": "43213306",
+    "doi": "10.1093/bjd/ljag539"
+   },
+   "tipos_publicacao": [
+    "Journal Article"
+   ],
+   "periodico": "The British journal of dermatology",
+   "consulta": "periódico Br J Dermatol",
+   "id": "389b91f28aef3999",
+   "encontrado_em": "2026-12-19T14:52:33+00:00",
+   "relatorios": [],
+   "ideia_conteudo": null,
+   "ideia_usada_em": null,
+   "alerta_enviado_em": null,
+   "mencoes": [],
+   "nivel_fonte": 2,
+   "tipo_evidencia": "estudo observacional",
+   "status_terapia": null,
+   "assuntos": [
+    "Câncer de pele (geral)"
+   ],
+   "assunto": "Câncer de pele (geral)",
+   "alerta_seguranca": false,
+   "marketing": false,
+   "dermatologico": true,
+   "fonte_primaria_confirmada": true,
+   "pontuacao": 3,
+   "justificativa_relevancia": [
+    "evidência: estudo observacional (+1)",
+    "fonte: fonte científica (periódico/base) (+1)",
+    "periódico de alto impacto (+1)"
+   ],
+   "relevancia": "interessante",
+   "observacoes_validacao": [],
+   "resumo": "Considerable heterogeneity exists in patient-reported outcome and experience measures used in keratinocyte cancer studies, limiting comparability and application to clinical and policy decision-making. We provide guidance supporting selection of instruments across clinical care, research, and health technology assessment, according to study goals.",
+   "titulo": "Patient-Reported Outcome Measures and Patient-Reported Experience Measures in keratinocyte cancers: A scoping review.",
+   "limitacoes": [
+    "Estudo observacional: mostra associação, não prova causalidade."
+   ],
+   "modo_analise": "heuristico"
+  },
   {
    "titulo_original": "TCE-MT destaca redução do abandono da hanseníase",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5",
@@ -5622,7 +9719,15 @@
    "ideia_conteudo": null,
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "Rayo",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFpPOERGcVpobFZVUkNwUEFGank3M2tWVEFDTHBJcVRLRG1HM1Q3RGRqbExkUlE3akxna1hlOUtMRTFmbHk5aVFsSjVUQWI3RGN2YTVRdk81eFdieVVjQm5hVVNIS0U2WHpPdUFzcHZERk03d21hUVJzdkltQWhiRWxJbkJBZU5yYWN2NjRYdkRNTVR6MUU1T0FKb012SGVOZ3FRUnpXaFl5b19PTlM5VnJwUzVVN2hhdTBGYjVpc3M",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:45+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 4,
    "tipo_evidencia": "notícia",
    "status_terapia": null,
@@ -7369,7 +11474,15 @@
    "ideia_conteudo": null,
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "Journal of the American Academy of Dermatology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211786",
+     "tipo_fonte": "periodico",
+     "visto_em": "2026-12-19T14:52:39+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 2,
    "tipo_evidencia": "carta/editorial (opinião)",
    "status_terapia": null,
@@ -8993,7 +13106,15 @@
    "ideia_conteudo": null,
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUG1LMnNVdzUtbFhXRU53VF9pTzhOZ3hXako0Ti1JZmQzTldWSGl1Tmo2eVVoaWRwbXJCZ2VEQWJOUEo4QkVqXzJCNENhOFhLSV9pSms1UzBLVVlTX0UxTlhMMzFPQkZFbTdRY2x3ODYtWXc2VWhWd3Q1amlIemszWDdNUnhLaHl2VGZZSTc2VEI3UmM",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:47+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 4,
    "tipo_evidencia": "notícia",
    "status_terapia": null,
@@ -26704,6 +30825,13 @@
      "tipo_fonte": "noticia",
      "visto_em": "2026-12-15T06:07:40+00:00",
      "motivo": "título equivalente"
+    },
+    {
+     "fonte": "Tribuna Online",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRqd0xsQXBtdk5vU01SaTZtUnV3ZmNEcUpvZm5pNU9XX3p4cHg5WF9oTk4yMjFYYThZT1lMNXdoWEE0M2pnSDBieDFCWmhRVHZLYzREUGphUzF6WDN5SHVEX2E0S2tWVF9zY2IzSDJMRDFNcDBWR19DMW1kUkNtYkJJVjE0ZnkwRktHRGcyLVNVWEhDbzU4UHZFS09qZw",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:52+00:00",
+     "motivo": "repercussão na imprensa"
     }
    ],
    "nivel_fonte": 1,
@@ -31984,7 +36112,15 @@
    },
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "Journal of the American Academy of Dermatology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211800",
+     "tipo_fonte": "periodico",
+     "visto_em": "2026-12-19T14:52:36+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 2,
    "tipo_evidencia": "ensaio clínico randomizado",
    "status_terapia": "em estudo",
@@ -38169,6 +42305,13 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWFmQkFfQWhPcmoyVlJqRGFDNTVUVmd5YTdjdU5yNE5SUkxpUklVNDdaaUhXUWlpVk5XRU5Wd21SN3N5LVhoTlRNa1JpanRUanhnMzZUbDdyeUZkMHNvM1ROVms2QTNsdExINEdhZ1RfUlladFh1alByeTNnR01FNFJGNm9DS3ZET2xPTGpFeEFzaWtqZzFMVHluNEhWTkluTXJn",
      "tipo_fonte": "noticia",
      "visto_em": "2026-12-13T00:52:42+00:00",
+     "motivo": "título equivalente"
+    },
+    {
+     "fonte": "BioBuzz",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSktPVWNTMmcxUlVaNjUzX3JaT25YWWFvOVVNZE9teXBXZTlLTktLVUdxUDBFYnFLTUxfU0lwcHY2VFhZbW1XaWNBNTNKLVlLU3Z3Z3l0TDRWYlFuTmFLdThQMmhtUm1iY041MU9rOHl6WW04bUFLblR3S2N4WmpKeGpWblZqRGVkQ2lwNWpuNFl5RmYwa0FpSFVNZVU2bDB2SDhFX3A5cTBUUXRGMUNSWnpIWXV6RkdhSGdPWTQzOTI",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:44+00:00",
      "motivo": "título equivalente"
     }
    ],
@@ -51895,7 +56038,15 @@
    "ideia_conteudo": null,
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeW82RFBycnNBLUlOQ0s3dmlnWUx2enZEamwwcVhPQ2l2dWJZM09TUF92clRtVFRqUHJjU0lpMjJZTHc1MmpzSmxYdHNlNEJpOU0zYWFmX3pSbGU0SW9lVUlvTEc2VXJmd29YMzNlazhualIySEdSRDlwR2RnRndHV0lpVllYaWk1UEcwUE5JSlRpWkJo",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:47+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 4,
    "tipo_evidencia": "notícia",
    "status_terapia": null,
@@ -59465,7 +63616,15 @@
    "ideia_conteudo": null,
    "ideia_usada_em": null,
    "alerta_enviado_em": null,
-   "mencoes": [],
+   "mencoes": [
+    {
+     "fonte": "Journal of the American Academy of Dermatology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211801",
+     "tipo_fonte": "periodico",
+     "visto_em": "2026-12-19T14:52:36+00:00",
+     "motivo": "título equivalente"
+    }
+   ],
    "nivel_fonte": 2,
    "tipo_evidencia": "carta/editorial (opinião)",
    "status_terapia": null,
@@ -73180,6 +77339,13 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclBuMGh2TmQtYmVNZE9WUllLUTBKX1lBSGhYYktncXRXNEw4N3A4enF5M0lwWm5iMFRmblpBZTVta0NyREhKTHc3V2FKbUpXemZaYk5xbDFfX3lxMzQzQlQxRHBiQ213OXFxWC1nSDNQNXNVWFhfd0FyRXA3a1lRS044YUJzLW11cVJDWmNwa0NTYm9BajZ2MA",
      "tipo_fonte": "noticia",
      "visto_em": "2026-12-17T15:37:17+00:00",
+     "motivo": "repercussão na imprensa"
+    },
+    {
+     "fonte": "Jornal Primeira Página",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3lMRklPU0RQeUF5SFhyT3h0R3J1UWUtYm1VMWFwZlNvaUxfU2E0aE8tY2dDZ0d0TXFxaUd1V3ZWc0ZuaXJBUzdvSVFDV3FkajZRQ01ZbWtobWFXbFctUjVzTm5CdkFxbUVxV3ptQ0ExeXVUTmNOcTJLS1BxYXFCaWNUTEF2UTZpRjRWRHVnZEpUdFBIS3c",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:52+00:00",
      "motivo": "repercussão na imprensa"
     }
    ],
@@ -96591,6 +100757,13 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3JhcFBQOXlMOGU1MUlOTkV6aFdTUjY0bzV6ZlBmQ3RreUR2Z3hBTkV4cmV1LWMxYm0xTW0tdHVCQ1VUOXMzb2tLOFFHM3hOYTNvZThVWnpXeVJxQ2Y0WW04a3BELXJSOGlWWXZlRWN5RkRheHZhWllnR3JVMDI0RHVKckZoVEJHMExxcTZtUTRySU9oM3BXbVpuQ2lHUXhmSThyMGoxVkhvQQ",
      "tipo_fonte": "noticia",
      "visto_em": "2026-11-27T18:41:18+00:00",
+     "motivo": "repercussão na imprensa"
+    },
+    {
+     "fonte": "The American Journal of Managed Care",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUlRQU1MX3NPTWYtUEhxdk51Ym9JeW1BNWc5SGdod0JxdjdUQzN0aGpqczVsX1NTemZVVDlQRmR4aUlFdm9WX1FlRU1DRlRDX3BSbWtvaU9XNGxacnJrdUJIWkNKRGlsZlNWdzhJbU5BQnpiblctV2dienh3dC1sak52YlZnNTdmcTBpeW9TQjVTWkR5STRpTUZUczM1R1dMenVSekUtZnp2dw",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:52+00:00",
      "motivo": "repercussão na imprensa"
     }
    ],
@@ -142702,6 +146875,13 @@
      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSTVzbTUxbENHODJ2d1lZeVdnQ2xLT3dJSHBqWTlMbUI2WDIyd3NpTDBkMGlMMFhPTTFSUFY4Y21qUVEwTnkzRGhGRUZ1bWNXSVpfSFZsdWhYLXRmT2VINWJzMmlCV0tRbDlOOTJtSjQyOTJTa1ZJXzJhRzVzdnZJUXVMQk9MdTVZa0FqSm90bTl6Rk1qQXVPbFA0M19zdVA0MkV2N2MydnM5ZlR1YUljUzdtNXcxWktXTmtkNmh3bE1rZ2dQanVvems3d2EteVQ0eUR2aTRlTUMyRUpPd1drUmkyc3RibzBKc3c2d2lFVloyeWtHaXF1eXg0b0c4Q0ZwQWVPaW9zYTBRUVMtUk1JWHBvQkRpU1c00gGeAkFVX3lxTE91Y0tnRWE2TDNTcDBOUW1jb2xGU24ycHgwU1NHX1l6MVJ0YlVjRmk0NmVWekg1LVFKUUtMVDhnYzF2TkpyY2I3MW1pTXlTaFlNcDMxUE1kVnZTN05rd2ZlOVg3S3hOc1pPNU9QTGZ6VUNKaUNoX2t1YVNkWWxCcmxaR0V2cllsUkoyUm5iMFY0YVo5c1RwWk14Z1BqcXdhVTRMNHRHQ0o1eGVvc1RibUdJN2xteG9DcDN3MnF2d041cnFaTEJfblBMMUhJMUMyTHhjSXpmR1R6UmhuR3hZUFNBNC02SjNuSE5jcVNXWHVCRUhNR25LZjN3VUhRNlAwS2NnR2xIVWZ1b2FRYkpkTWdYZWNJTlRtQjVGQnJDdnc",
      "tipo_fonte": "noticia",
      "visto_em": "2026-12-17T15:37:11+00:00",
+     "motivo": "título equivalente"
+    },
+    {
+     "fonte": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR254ZzNCZXh0VU40MFdudk8yeG0xUGtqR0pTS1NYLTRTdHd5cGxRdDFRQWp0SlR0VzhyZGIzV3hkVjUwY3J1eFhBVTRvR2Y1VUV4ZU5rTFFKamZoUGJLUWR5allKTFR2cDFYaDlSNGwwdm1PLU5Ka2dFUzNSNUFVMTUxWEpoZ2RwWkowa0M3R19HUjY5b1k0ZVNBMA",
+     "tipo_fonte": "noticia",
+     "visto_em": "2026-12-19T14:52:46+00:00",
      "motivo": "título equivalente"
     }
    ],
